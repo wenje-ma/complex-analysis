@@ -1,6 +1,6 @@
 # week5
 
-> **定理 9.1.3 (刘维尔定理)**
+> **定理 9.1.3 (Liouville 定理)**
 > 
 > $\mathbb{C}$ 上的有界整函数必为常值函数.
 
@@ -22,11 +22,11 @@
 
 ## 9.4-2
 
-令 $f$ 是单位圆盘 $\mathbb{D}:=\left\{z\in\mathbb{C}:\left|z\right|<1\right\}$ 上的全纯函数而且 $\left|f'\left(z\right)\right|\le\frac{1}{1-\left|z\right|}$, $\forall{}z\in\mathbb{D}$. 证明: 函数 $f$ 在 $z=0$ 处的泰勒级数的系数 $c_{n}$ 都满足 $\left|c_{n}\right|<{}e$, $\forall{}n\in\mathbb{N}\setminus\left\{0\right\}$.
+令 $f$ 是单位圆盘 $\mathbb{D}:=\left\{z\in\mathbb{C}:\left|z\right|<1\right\}$ 上的全纯函数而且 $\left|f'\left(z\right)\right|\le\frac{1}{1-\left|z\right|}$, $\forall{}z\in\mathbb{D}$. 证明: 函数 $f$ 在 $z=0$ 处的 Taylor 级数的系数 $c_{n}$ 都满足 $\left|c_{n}\right|<{}e$, $\forall{}n\in\mathbb{N}\setminus\left\{0\right\}$.
 
 ### 解答 9.4-2
 
-$f$ 在 $0$ 处的泰勒系数 $c_{n}=\frac{f^{\left(n\right)}\left(0\right)}{n!}$. 由**定理 8.3.3 (高阶导数公式)** 对 $f'$ 应用 $n-1$ 阶导数, 取 $0<{}r<1$:
+$f$ 在 $0$ 处的 Taylor 系数 $c_{n}=\frac{f^{\left(n\right)}\left(0\right)}{n!}$. 由**定理 8.3.3 (高阶导数公式)** 对 $f'$ 应用 $n-1$ 阶导数, 取 $0<{}r<1$:
 
 $$
 f^{\left(n\right)}\left(0\right)=\frac{\left(n-1\right)!}{2\pi{}i}\int_{\left|z\right|=r}\frac{f'\left(z\right)}{z^{n}}\,dz.
@@ -54,7 +54,7 @@ $\blacksquare$
 
 ### 解答 9.4-4
 
-不存在. 反设存在 $D$ 上的全纯函数 $F$ 满足 $F\left(x\right)=f\left(x\right)$ 对实轴上的一切点成立. 由实分析中已知 $f$ 在 $0$ 处各阶导数都存在且 $f^{\left(n\right)}\left(0\right)=0$, $\forall{}n\ge0$ (函数 $e^{-1/x^{2}}$ 是实光滑而非实解析的典型例子). 因 $F$ 与 $f$ 在实轴重合, $F^{\left(n\right)}\left(0\right)=f^{\left(n\right)}\left(0\right)=0$, 故 $F$ 在 $0$ 处的泰勒级数各项系数均为 $0$, 于是 $F$ 在 $0$ 的某邻域上恒为 $0$. 由**定理 9.3.2 (恒等定理)**, $F\equiv0$ 在 $D$ 上. 但取实轴上 $x\ne0$, $F\left(x\right)=0\ne{}e^{-1/x^{2}}=f\left(x\right)$, 矛盾. 故不存在.
+不存在. 反设存在 $D$ 上的全纯函数 $F$ 满足 $F\left(x\right)=f\left(x\right)$ 对实轴上的一切点成立. 由实分析中已知 $f$ 在 $0$ 处各阶导数都存在且 $f^{\left(n\right)}\left(0\right)=0$, $\forall{}n\ge0$ (函数 $e^{-1/x^{2}}$ 是实光滑而非实解析的典型例子). 因 $F$ 与 $f$ 在实轴重合, $F^{\left(n\right)}\left(0\right)=f^{\left(n\right)}\left(0\right)=0$, 故 $F$ 在 $0$ 处的 Taylor 级数各项系数均为 $0$, 于是 $F$ 在 $0$ 的某邻域上恒为 $0$. 由**定理 9.3.2 (恒等定理)**, $F\equiv0$ 在 $D$ 上. 但取实轴上 $x\ne0$, $F\left(x\right)=0\ne{}e^{-1/x^{2}}=f\left(x\right)$, 矛盾. 故不存在.
 
 $\blacksquare$
 
@@ -72,7 +72,7 @@ $\blacksquare$
 
 ## 9.4-8
 
-(波莱尔-卡拉泰奥多里不等式) 令 $f$ 是闭圆盘 $\left\{z\in\mathbb{C}:\left|z\right|\le{}R\right\}$ 上的全纯函数, $\sum_{k=0}^{\infty}a_{k}z^{k}$ 为 $f$ 在 $0$ 处的泰勒级数. 证明:
+(Borel-Carathéodory 不等式) 令 $f$ 是闭圆盘 $\left\{z\in\mathbb{C}:\left|z\right|\le{}R\right\}$ 上的全纯函数, $\sum_{k=0}^{\infty}a_{k}z^{k}$ 为 $f$ 在 $0$ 处的 Taylor 级数. 证明:
 
 $$
 \left|a_{k}\right|R^{k}\le4\max_{0\le\theta\le2\pi}\operatorname{Re}f\left(Re^{i\theta}\right)+4\left|f\left(0\right)\right|,\quad\forall{}k\in\mathbb{N}.
@@ -80,7 +80,7 @@ $$
 
 ### 解答 9.4-8
 
-记 $A=\max_{0\le\theta\le2\pi}\operatorname{Re}f\left(Re^{i\theta}\right)$, $u=\operatorname{Re}f$. 对 $k\ge1$, 由 $f\left(Re^{i\theta}\right)=\sum_{j=0}^{\infty}a_{j}R^{j}e^{ij\theta}$ 及 $u=\operatorname{Re}f$ 的傅里叶展开, 对 $k\ge1$ 有
+记 $A=\max_{0\le\theta\le2\pi}\operatorname{Re}f\left(Re^{i\theta}\right)$, $u=\operatorname{Re}f$. 对 $k\ge1$, 由 $f\left(Re^{i\theta}\right)=\sum_{j=0}^{\infty}a_{j}R^{j}e^{ij\theta}$ 及 $u=\operatorname{Re}f$ 的 Fourier 展开, 对 $k\ge1$ 有
 
 $$
 \frac{1}{2\pi}\int_{0}^{2\pi}u\left(Re^{i\theta}\right)e^{-ik\theta}\,d\theta=\frac{1}{2}a_{k}R^{k},
@@ -104,7 +104,7 @@ $\blacksquare$
 
 ## 9.4-10
 
-(洛必达法则) 令 $D\subset\mathbb{C}$ 是开集, $f,g$ 为 $D$ 上的全纯函数, $a\in{}D$ 为它们的共同孤立零点. 证明:
+(l'Hôpital 法则) 令 $D\subset\mathbb{C}$ 是开集, $f,g$ 为 $D$ 上的全纯函数, $a\in{}D$ 为它们的共同孤立零点. 证明:
 
 (i) 若 $f$ 和 $g$ 均在 $a$ 处有 $m$-阶零点, 则 $\lim_{z\to{}a}\frac{f\left(z\right)}{g\left(z\right)}=\lim_{z\to{}a}\frac{f^{\left(m\right)}\left(z\right)}{g^{\left(m\right)}\left(z\right)}$;
 
@@ -118,7 +118,7 @@ $$
 \frac{f\left(z\right)}{g\left(z\right)}=\frac{f_{1}\left(z\right)}{g_{1}\left(z\right)}\to\frac{f_{1}\left(a\right)}{g_{1}\left(a\right)}.
 $$
 
-另一方面由莱布尼茨公式, $f^{\left(m\right)}\left(a\right)=m!f_{1}\left(a\right)$, $g^{\left(m\right)}\left(a\right)=m!g_{1}\left(a\right)$, 故
+另一方面由 Leibniz 公式, $f^{\left(m\right)}\left(a\right)=m!f_{1}\left(a\right)$, $g^{\left(m\right)}\left(a\right)=m!g_{1}\left(a\right)$, 故
 
 $$
 \lim_{z\to{}a}\frac{f^{\left(m\right)}\left(z\right)}{g^{\left(m\right)}\left(z\right)}=\frac{m!f_{1}\left(a\right)}{m!g_{1}\left(a\right)}=\frac{f_{1}\left(a\right)}{g_{1}\left(a\right)}=\lim_{z\to{}a}\frac{f\left(z\right)}{g\left(z\right)}.
@@ -162,7 +162,7 @@ $$
 g\left(z\right)=\frac{z}{f\left(z\right)},
 $$
 
-则 $g\left(0\right)=0$, 且对 $z\ne0$, $\left|g\left(z\right)\right|=\frac{\left|z\right|}{\left|f\left(z\right)\right|}<1$. 故 $\left|g\left(z\right)\right|<1$ 在 $\mathbb{C}$ 上成立, $g$ 是有界整函数. 由**定理 9.1.3 (刘维尔定理)**, $g$ 为常值; 又 $g\left(0\right)=0$, 故 $g\equiv0$, 这与 $g\left(z\right)=\frac{z}{f\left(z\right)}\ne0$ ($z\ne0$) 矛盾. 故不存在.
+则 $g\left(0\right)=0$, 且对 $z\ne0$, $\left|g\left(z\right)\right|=\frac{\left|z\right|}{\left|f\left(z\right)\right|}<1$. 故 $\left|g\left(z\right)\right|<1$ 在 $\mathbb{C}$ 上成立, $g$ 是有界整函数. 由**定理 9.1.3 (Liouville 定理)**, $g$ 为常值; 又 $g\left(0\right)=0$, 故 $g\equiv0$, 这与 $g\left(z\right)=\frac{z}{f\left(z\right)}\ne0$ ($z\ne0$) 矛盾. 故不存在.
 
 $\blacksquare$
 
@@ -172,7 +172,7 @@ $\blacksquare$
 
 ### 解答 9.4-17
 
-$f:\mathbb{C}\to\mathbb{D}$ 取值于开单位圆盘, 故 $\left|f\left(z\right)\right|<1$ 在 $\mathbb{C}$ 上成立, $f$ 是有界整函数. 由**定理 9.1.3 (刘维尔定理)**, $f$ 在 $\mathbb{C}$ 上为常值. 故
+$f:\mathbb{C}\to\mathbb{D}$ 取值于开单位圆盘, 故 $\left|f\left(z\right)\right|<1$ 在 $\mathbb{C}$ 上成立, $f$ 是有界整函数. 由**定理 9.1.3 (Liouville 定理)**, $f$ 在 $\mathbb{C}$ 上为常值. 故
 
 $$
 f\left(10\right)=f\left(2\right)=\frac{2+i}{8}.
@@ -186,6 +186,6 @@ $\blacksquare$
 
 ### 解答 9.4-18
 
-$\operatorname{Im}\frac{a_{1}}{a_{2}}\ne0$ 表明 $\frac{a_{1}}{a_{2}}\notin\mathbb{R}$, 故 $a_{1},a_{2}$ 在 $\mathbb{R}$ 上线性无关. 由周期性, 平行四边形 $\Pi=\left\{sa_{1}+ta_{2}:0\le{}s,t\le1\right\}$ 是 $f$ 的基本平行四边形, 它在 $\mathbb{C}$ 中有界 (紧集), 故 $\left|f\right|$ 在 $\Pi$ 上有界. 又对任意 $z\in\mathbb{C}$, 存在 $s,t\in\left[0,1\right)$ 与 $m,n\in\mathbb{Z}$ 使 $z=sa_{1}+ta_{2}+ma_{1}+na_{2}$, 由双周期性 $f\left(z\right)=f\left(sa_{1}+ta_{2}\right)$, 故 $\left|f\right|$ 在 $\mathbb{C}$ 上一致有界. $f$ 是有界整函数, 由**定理 9.1.3 (刘维尔定理)**, $f$ 为常值.
+$\operatorname{Im}\frac{a_{1}}{a_{2}}\ne0$ 表明 $\frac{a_{1}}{a_{2}}\notin\mathbb{R}$, 故 $a_{1},a_{2}$ 在 $\mathbb{R}$ 上线性无关. 由周期性, 平行四边形 $\Pi=\left\{sa_{1}+ta_{2}:0\le{}s,t\le1\right\}$ 是 $f$ 的基本平行四边形, 它在 $\mathbb{C}$ 中有界 (紧集), 故 $\left|f\right|$ 在 $\Pi$ 上有界. 又对任意 $z\in\mathbb{C}$, 存在 $s,t\in\left[0,1\right)$ 与 $m,n\in\mathbb{Z}$ 使 $z=sa_{1}+ta_{2}+ma_{1}+na_{2}$, 由双周期性 $f\left(z\right)=f\left(sa_{1}+ta_{2}\right)$, 故 $\left|f\right|$ 在 $\mathbb{C}$ 上一致有界. $f$ 是有界整函数, 由**定理 9.1.3 (Liouville 定理)**, $f$ 为常值.
 
 $\blacksquare$

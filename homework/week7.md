@@ -2,21 +2,21 @@
 
 > **命题 4.3.7**
 > 
-> 莫比乌斯变换把两交点映射到 $0$ 与 $\infty$ 时, 相交两圆被映成过原点的两条直线, 区域映成角域.
+> Möbius 变换把两交点映射到 $0$ 与 $\infty$ 时, 相交两圆被映成过原点的两条直线, 区域映成角域.
 
 > **定义 6.2.4 (幂函数)**
 > 
 > $z^{\alpha}=e^{\alpha\log{}z}$ 把角域 $\left\{0<\arg{}z<\beta\right\}$ 共形地映成角域 $\left\{0<\arg{}w<\alpha\beta\right\}$ (取合适的全纯分支).
 
-> **定理 8.3.1 (柯西积分公式)**
+> **定理 8.3.1 (Cauchy 积分公式)**
 > 
-> 若 $f$ 在含若当闭曲线 $\gamma$ 及其内区域的区域上全纯, $z$ 在 $\gamma$ 的内区域, 则 $f\left(z\right)=\frac{1}{2\pi{}i}\int_{\gamma}\frac{f\left(\zeta\right)}{\zeta-z}\,d\zeta$.
+> 若 $f$ 在含 Jordan 闭曲线 $\gamma$ 及其内区域的区域上全纯, $z$ 在 $\gamma$ 的内区域, 则 $f\left(z\right)=\frac{1}{2\pi{}i}\int_{\gamma}\frac{f\left(\zeta\right)}{\zeta-z}\,d\zeta$.
 
-> **定理 10.3.1 (施瓦茨引理)**
+> **定理 10.3.1 (Schwarz 引理)**
 > 
 > 若 $f:\mathbb{D}\to\mathbb{D}$ 全纯且 $f\left(0\right)=0$, 则 $\left|f\left(z\right)\right|\le\left|z\right|$ 且 $\left|f'\left(0\right)\right|\le1$; 等号当且仅当 $f\left(z\right)=e^{i\theta}z$.
 
-> **定理 11.2.2 (黎曼映射定理)**
+> **定理 11.2.2 (Riemann 映射定理)**
 > 
 > 任意不为全平面的单连通区域都与开单位圆盘共形等价.
 
@@ -36,9 +36,9 @@ $$
 L_{h}\left(f\left(\gamma\right)\right)=\int_{\gamma}\frac{\left|f'\left(z\right)\right|}{1-\left|f\left(z\right)\right|^{2}}\left|dz\right|.
 $$
 
-由**定理 10.3.4 (施瓦茨-皮克引理)** 的微分形式, $\frac{\left|f'\left(z\right)\right|}{1-\left|f\left(z\right)\right|^{2}}\le\frac{1}{1-\left|z\right|^{2}}$, $\forall{}z\in\mathbb{D}$, 故 $L_{h}\left(f\left(\gamma\right)\right)\le{}L_{h}\left(\gamma\right)$.
+由**定理 10.3.4 (Schwarz-Pick 引理)** 的微分形式, $\frac{\left|f'\left(z\right)\right|}{1-\left|f\left(z\right)\right|^{2}}\le\frac{1}{1-\left|z\right|^{2}}$, $\forall{}z\in\mathbb{D}$, 故 $L_{h}\left(f\left(\gamma\right)\right)\le{}L_{h}\left(\gamma\right)$.
 
-(ii) 若 $f\in\operatorname{auto}\left(\mathbb{D}\right)$, 则施瓦茨-皮克微分形式取等号, 故 $L_{h}\left(f\left(\gamma\right)\right)=L_{h}\left(\gamma\right)$. 反之, 若 $L_{h}\left(f\left(\gamma\right)\right)=L_{h}\left(\gamma\right)$, 则被积函数的不等式 $\frac{\left|f'\left(z\right)\right|}{1-\left|f\left(z\right)\right|^{2}}\le\frac{1}{1-\left|z\right|^{2}}$ 沿 $\gamma$ 处处取等号; 由**定理 10.3.4 (施瓦茨-皮克引理)** 的等号条件, $f$ 在含 $\gamma$ 的某开集上是自同构, 故 $f\in\operatorname{auto}\left(\mathbb{D}\right)$.
+(ii) 若 $f\in\operatorname{auto}\left(\mathbb{D}\right)$, 则 Schwarz-Pick 微分形式取等号, 故 $L_{h}\left(f\left(\gamma\right)\right)=L_{h}\left(\gamma\right)$. 反之, 若 $L_{h}\left(f\left(\gamma\right)\right)=L_{h}\left(\gamma\right)$, 则被积函数的不等式 $\frac{\left|f'\left(z\right)\right|}{1-\left|f\left(z\right)\right|^{2}}\le\frac{1}{1-\left|z\right|^{2}}$ 沿 $\gamma$ 处处取等号; 由**定理 10.3.4 (Schwarz-Pick 引理)** 的等号条件, $f$ 在含 $\gamma$ 的某开集上是自同构, 故 $f\in\operatorname{auto}\left(\mathbb{D}\right)$.
 
 $\blacksquare$
 
@@ -80,9 +80,9 @@ $$
 
 (iii) 设 $a=h\left(z_{0}\right)$. 若 $a\ne0$, 则 $g_{h}\in{}H\left(\Omega\right)$, $g_{h}\left(z_{0}\right)=0$, 且 $\left|g_{h}'\left(z_{0}\right)\right|=\left|h'\left(z_{0}\right)\right|\left(1-\left|a\right|^{2}\right)^{-1}>\left|h'\left(z_{0}\right)\right|=\sup$, 矛盾. 故 $h\left(z_{0}\right)=0$.
 
-(iv) 由**定理 10.3.1 (施瓦茨引理)**, 对 $f\in{}H\left(\mathbb{D}\right)$, $f\left(0\right)=0$ 时 $\left|f'\left(0\right)\right|\le1$, 且 $f\left(z\right)=z$ 达到 $\left|f'\left(0\right)\right|=1$. 由 (ii), $\sup\left|f'\left(0\right)\right|=1$. 又 $\operatorname{Re}f'\left(0\right)\le\left|f'\left(0\right)\right|\le1$, 且 $f\left(z\right)=z$ 使 $\operatorname{Re}f'\left(0\right)=1$, 故 $\sup\operatorname{Re}f'\left(0\right)=1$. 于是两上确界均为 $1$.
+(iv) 由**定理 10.3.1 (Schwarz 引理)**, 对 $f\in{}H\left(\mathbb{D}\right)$, $f\left(0\right)=0$ 时 $\left|f'\left(0\right)\right|\le1$, 且 $f\left(z\right)=z$ 达到 $\left|f'\left(0\right)\right|=1$. 由 (ii), $\sup\left|f'\left(0\right)\right|=1$. 又 $\operatorname{Re}f'\left(0\right)\le\left|f'\left(0\right)\right|\le1$, 且 $f\left(z\right)=z$ 使 $\operatorname{Re}f'\left(0\right)=1$, 故 $\sup\operatorname{Re}f'\left(0\right)=1$. 于是两上确界均为 $1$.
 
-(v) 若 $h\left(z\right)=z$, 则 $\operatorname{Re}h'\left(0\right)=1$. 反之若 $\operatorname{Re}h'\left(0\right)=1$, 则 $\left|h'\left(0\right)\right|\ge1$, 而**定理 10.3.1 (施瓦茨引理)** 给出 $\left|h'\left(0\right)\right|\le1$, 故 $\left|h'\left(0\right)\right|=1$. 施瓦茨引理等号条件: $h\left(z\right)=e^{i\theta}z$. 又 $\operatorname{Re}h'\left(0\right)=\cos\theta=1$, 故 $\theta=0$, 即 $h\left(z\right)=z$.
+(v) 若 $h\left(z\right)=z$, 则 $\operatorname{Re}h'\left(0\right)=1$. 反之若 $\operatorname{Re}h'\left(0\right)=1$, 则 $\left|h'\left(0\right)\right|\ge1$, 而**定理 10.3.1 (Schwarz 引理)** 给出 $\left|h'\left(0\right)\right|\le1$, 故 $\left|h'\left(0\right)\right|=1$. Schwarz 引理等号条件: $h\left(z\right)=e^{i\theta}z$. 又 $\operatorname{Re}h'\left(0\right)=\cos\theta=1$, 故 $\theta=0$, 即 $h\left(z\right)=z$.
 
 $\blacksquare$
 
@@ -92,7 +92,7 @@ $\blacksquare$
 
 ### 解答 11.3-11
 
-按**定义 11.2.6 (映射半径)**, $U$ 上任意全纯函数都有原函数, 这等价于 $U$ 内任意闭道路的积分为零, 即 $U$ 是单连通的 (单连通区域上全纯函数必有原函数, 且原函数存在性蕴含单连通). 又 $U\ne\mathbb{C}$, 故 $U$ 是不为全平面的单连通区域. 由**定理 11.2.2 (黎曼映射定理)**, $U$ 与开单位圆盘共形等价.
+按**定义 11.2.6 (映射半径)**, $U$ 上任意全纯函数都有原函数, 这等价于 $U$ 内任意闭道路的积分为零, 即 $U$ 是单连通的 (单连通区域上全纯函数必有原函数, 且原函数存在性蕴含单连通). 又 $U\ne\mathbb{C}$, 故 $U$ 是不为全平面的单连通区域. 由**定理 11.2.2 (Riemann 映射定理)**, $U$ 与开单位圆盘共形等价.
 
 $\blacksquare$
 
@@ -108,11 +108,11 @@ $\blacksquare$
 
 ### 解答 11.3-14
 
-(i) 存在性: 由**定理 11.2.2 (黎曼映射定理)**, 存在共形等价 $F:D\to\mathbb{D}$, 调整自同构使 $F\left(a\right)=0$. 设 $c=F'\left(a\right)\ne0$, 令 $f\left(z\right)=\frac{F\left(z\right)}{c}$, 则 $f:D\to\left\{\left|w\right|<\frac{1}{\left|c\right|}\right\}=\mathbb{D}_{\rho}$ ($\rho=\frac{1}{\left|c\right|}$), 且 $f\left(a\right)=0$, $f'\left(a\right)=1$.
+(i) 存在性: 由**定理 11.2.2 (Riemann 映射定理)**, 存在共形等价 $F:D\to\mathbb{D}$, 调整自同构使 $F\left(a\right)=0$. 设 $c=F'\left(a\right)\ne0$, 令 $f\left(z\right)=\frac{F\left(z\right)}{c}$, 则 $f:D\to\left\{\left|w\right|<\frac{1}{\left|c\right|}\right\}=\mathbb{D}_{\rho}$ ($\rho=\frac{1}{\left|c\right|}$), 且 $f\left(a\right)=0$, $f'\left(a\right)=1$.
 
-唯一性: 设 $f_{1}:D\to\mathbb{D}_{\rho_{1}}$, $f_{2}:D\to\mathbb{D}_{\rho_{2}}$ 均共形等价, $f_{i}\left(a\right)=0$, $f_{i}'\left(a\right)=1$. 则 $h=f_{2}\circ{}f_{1}^{-1}:\mathbb{D}_{\rho_{1}}\to\mathbb{D}_{\rho_{2}}$ 共形等价, $h\left(0\right)=0$, $h'\left(0\right)=\frac{f_{2}'\left(a\right)}{f_{1}'\left(a\right)}=1$. 令 $\psi\left(w\right)=\frac{\rho_{1}}{\rho_{2}}h\left(\rho_{1}w\right):\mathbb{D}\to\mathbb{D}$, 则 $\psi\left(0\right)=0$, $\psi'\left(0\right)=\frac{\rho_{1}}{\rho_{2}}\cdot1$. 由**定理 10.3.1 (施瓦茨引理)** $\left|\psi'\left(0\right)\right|\le1$, 即 $\rho_{1}\le\rho_{2}$; 对称地 $\rho_{2}\le\rho_{1}$, 故 $\rho_{1}=\rho_{2}$, 且 $\left|\psi'\left(0\right)\right|=1$, 施瓦茨等号给 $\psi\left(w\right)=e^{i\theta}w$, 再由 $\psi'\left(0\right)=1$ 得 $\theta=0$, $\psi=\text{id}$, $h=\text{id}$, $f_{1}=f_{2}$. 唯一性得证.
+唯一性: 设 $f_{1}:D\to\mathbb{D}_{\rho_{1}}$, $f_{2}:D\to\mathbb{D}_{\rho_{2}}$ 均共形等价, $f_{i}\left(a\right)=0$, $f_{i}'\left(a\right)=1$. 则 $h=f_{2}\circ{}f_{1}^{-1}:\mathbb{D}_{\rho_{1}}\to\mathbb{D}_{\rho_{2}}$ 共形等价, $h\left(0\right)=0$, $h'\left(0\right)=\frac{f_{2}'\left(a\right)}{f_{1}'\left(a\right)}=1$. 令 $\psi\left(w\right)=\frac{\rho_{1}}{\rho_{2}}h\left(\rho_{1}w\right):\mathbb{D}\to\mathbb{D}$, 则 $\psi\left(0\right)=0$, $\psi'\left(0\right)=\frac{\rho_{1}}{\rho_{2}}\cdot1$. 由**定理 10.3.1 (Schwarz 引理)** $\left|\psi'\left(0\right)\right|\le1$, 即 $\rho_{1}\le\rho_{2}$; 对称地 $\rho_{2}\le\rho_{1}$, 故 $\rho_{1}=\rho_{2}$, 且 $\left|\psi'\left(0\right)\right|=1$, Schwarz 等号给 $\psi\left(w\right)=e^{i\theta}w$, 再由 $\psi'\left(0\right)=1$ 得 $\theta=0$, $\psi=\text{id}$, $h=\text{id}$, $f_{1}=f_{2}$. 唯一性得证.
 
-(ii) 记 $\rho=\rho\left(D,a\right)$, 取 $f:D\to\mathbb{D}_{\rho}$, $f\left(a\right)=0$, $f'\left(a\right)=1$. 由 $D'\subset{}D$, $f|_{D'}$ 单叶全纯. 由 (i), 存在共形等价 $F:D'\to\mathbb{D}_{\rho\left(D',a\right)}$, $F\left(a\right)=0$, $F'\left(a\right)=1$. 若 $\rho\left(D',a\right)>\rho$, 则 $f\circ{}F^{-1}:\mathbb{D}_{\rho\left(D',a\right)}\to\mathbb{D}_{\rho}$, 限制到 $\mathbb{D}_{\rho}$ 上得 $\mathbb{D}_{\rho}\to\mathbb{D}_{\rho}$ 共形等价, 在 $0$ 处导数 $=\frac{f'\left(a\right)}{F'\left(a\right)}=1$, 由施瓦茨引理它为恒同, 从而 $F^{-1}\left(\mathbb{D}_{\rho}\right)=D'$ 且 $f\left(D'\right)=\mathbb{D}_{\rho}$, 这与 $D'\subsetneq{}D$ 时 $f\left(D'\right)\subsetneq\mathbb{D}_{\rho}$ 矛盾. 故 $\rho\left(D',a\right)\le\rho\left(D,a\right)$. 若等号在某 $b$ 成立, 同一论证 (复合为恒同) 给出 $f\left(D'\right)=\mathbb{D}_{\rho}$, 即 $D'=D$.
+(ii) 记 $\rho=\rho\left(D,a\right)$, 取 $f:D\to\mathbb{D}_{\rho}$, $f\left(a\right)=0$, $f'\left(a\right)=1$. 由 $D'\subset{}D$, $f|_{D'}$ 单叶全纯. 由 (i), 存在共形等价 $F:D'\to\mathbb{D}_{\rho\left(D',a\right)}$, $F\left(a\right)=0$, $F'\left(a\right)=1$. 若 $\rho\left(D',a\right)>\rho$, 则 $f\circ{}F^{-1}:\mathbb{D}_{\rho\left(D',a\right)}\to\mathbb{D}_{\rho}$, 限制到 $\mathbb{D}_{\rho}$ 上得 $\mathbb{D}_{\rho}\to\mathbb{D}_{\rho}$ 共形等价, 在 $0$ 处导数 $=\frac{f'\left(a\right)}{F'\left(a\right)}=1$, 由 Schwarz 引理它为恒同, 从而 $F^{-1}\left(\mathbb{D}_{\rho}\right)=D'$ 且 $f\left(D'\right)=\mathbb{D}_{\rho}$, 这与 $D'\subsetneq{}D$ 时 $f\left(D'\right)\subsetneq\mathbb{D}_{\rho}$ 矛盾. 故 $\rho\left(D',a\right)\le\rho\left(D,a\right)$. 若等号在某 $b$ 成立, 同一论证 (复合为恒同) 给出 $f\left(D'\right)=\mathbb{D}_{\rho}$, 即 $D'=D$.
 
 (iii) 设 $f:D\to\mathbb{D}_{\rho\left(D,a\right)}$, $f\left(a\right)=0$, $f'\left(a\right)=1$. 因 $g$ 单叶, $g\left(D\right)$ 是单连通区域, 且 $\widetilde{f}\left(z\right):=g'\left(a\right)\,f\left(g^{-1}\left(z\right)\right)$ 把 $g\left(D\right)$ 共形地映成 $\mathbb{D}_{\left|g'\left(a\right)\right|\rho\left(D,a\right)}$, 且 $\widetilde{f}\left(g\left(a\right)\right)=0$, $\widetilde{f}'\left(g\left(a\right)\right)=g'\left(a\right)f'\left(a\right)\cdot\frac{1}{g'\left(a\right)}=1$. 由 (i) 的唯一性, $\rho\left(g\left(D\right),g\left(a\right)\right)\le\left|g'\left(a\right)\right|\rho\left(D,a\right)$. 对 $g^{-1}$ 应用同一论证得反向不等式, 故 $\rho\left(g\left(D\right),g\left(a\right)\right)=\left|g'\left(a\right)\right|\rho\left(D,a\right)$.
 
@@ -120,7 +120,7 @@ $\blacksquare$
 
 ## 11.3-19
 
-设 $D\subset\mathbb{C}$ 是以若当闭曲线为边界的单连通区域. 若 $f$ 和 $g$ 都是 $D$ 上的全纯函数而且满足: (i) $f$ 和 $g$ 均可连续延拓到边界 $\partial{}D$; (ii) $f$ 和 $g$ 均是 $D$ 到某一区域的共形等价映射; (iii) 存在三个不同的点 $z_{1},z_{2},z_{3}\in\partial{}D$ 使得 $f\left(z_{j}\right)=g\left(z_{j}\right)$, $j=1,2,3$. 证明: $f$ 和 $g$ 在 $D$ 上恒等并举例说明上述条件 (iii) 中的三个点不能减少成两个点.
+设 $D\subset\mathbb{C}$ 是以 Jordan 闭曲线为边界的单连通区域. 若 $f$ 和 $g$ 都是 $D$ 上的全纯函数而且满足: (i) $f$ 和 $g$ 均可连续延拓到边界 $\partial{}D$; (ii) $f$ 和 $g$ 均是 $D$ 到某一区域的共形等价映射; (iii) 存在三个不同的点 $z_{1},z_{2},z_{3}\in\partial{}D$ 使得 $f\left(z_{j}\right)=g\left(z_{j}\right)$, $j=1,2,3$. 证明: $f$ 和 $g$ 在 $D$ 上恒等并举例说明上述条件 (iii) 中的三个点不能减少成两个点.
 
 ### 解答 11.3-19
 
@@ -132,7 +132,7 @@ $$
 
 即 $h$ 在 $f\left(\partial{}D\right)$ 的三个不同点处保持不动.
 
-$f\left(D\right)$ 也是以若当闭曲线为边界的区域. 取共形等价 $\Psi:f\left(D\right)\to\mathbb{D}$, 则 $\widetilde{h}=\Psi\circ{}h\circ\Psi^{-1}:\mathbb{D}\to\mathbb{D}$ 是全纯自同构, 且它在 $\partial\mathbb{D}$ 的三个不同点 $\Psi\left(f\left(z_{1}\right)\right),\Psi\left(f\left(z_{2}\right)\right),\Psi\left(f\left(z_{3}\right)\right)$ 处等于恒同. $\mathbb{D}$ 的自同构都是莫比乌斯变换, 而莫比乌斯变换由三对对应点唯一确定, 故 $\widetilde{h}=\text{id}$, 从而 $h=\text{id}$, $g=f$.
+$f\left(D\right)$ 也是以 Jordan 闭曲线为边界的区域. 取共形等价 $\Psi:f\left(D\right)\to\mathbb{D}$, 则 $\widetilde{h}=\Psi\circ{}h\circ\Psi^{-1}:\mathbb{D}\to\mathbb{D}$ 是全纯自同构, 且它在 $\partial\mathbb{D}$ 的三个不同点 $\Psi\left(f\left(z_{1}\right)\right),\Psi\left(f\left(z_{2}\right)\right),\Psi\left(f\left(z_{3}\right)\right)$ 处等于恒同. $\mathbb{D}$ 的自同构都是 Möbius 变换, 而 Möbius 变换由三对对应点唯一确定, 故 $\widetilde{h}=\text{id}$, 从而 $h=\text{id}$, $g=f$.
 
 反例 (两点不够): 取 $D=\mathbb{D}$, $f\left(z\right)=z$, $g\left(z\right)=\phi_{a}\left(z\right)=\frac{z-a}{1-az}$, 其中 $0<{}a<1$ 为实数. 二者都是 $\mathbb{D}$ 的自同构且连续延拓到边界. 在 $z=1$ 处 $\phi_{a}\left(1\right)=1=f\left(1\right)$, 在 $z=-1$ 处 $\phi_{a}\left(-1\right)=-1=f\left(-1\right)$, 即 $f,g$ 在两个边界点相等; 但 $a\ne0$ 时 $f\ne{}g$. 故三个点不能减少为两个点.
 
@@ -152,7 +152,7 @@ $\blacksquare$
 
 接着取 $t=\sqrt{u+1}$ (在 $\mathbb{C}\setminus\left[0,+\infty\right)$ 上取主分支): 因 $u+1\in\mathbb{C}\setminus\left[0,+\infty\right)$, 主平方根把 $\mathbb{C}\setminus\left[0,+\infty\right)$ 映成右半平面 $\left\{\operatorname{Re}t>0\right\}$.
 
-最后证莫比乌斯 $s\mapsto\frac{s-1}{s+1}$ 把右半平面映成开单位圆盘. 综上, 所求映射为
+最后证 Möbius $s\mapsto\frac{s-1}{s+1}$ 把右半平面映成开单位圆盘. 综上, 所求映射为
 
 $$
 F\left(z\right)=\frac{\sqrt{e^{2z}+1}-1}{\sqrt{e^{2z}+1}+1},
@@ -196,7 +196,7 @@ $\blacksquare$
 
 按**定义 6.2.4 (幂函数)**, 记 $D=\left\{\operatorname{Re}z>0\right\}\setminus\left\{\left|z-\frac{1}{2}\right|\le1\right\}$. 其边界为虚轴与圆 $\left|z-\frac{1}{2}\right|=1$, 两曲线交于 $z=\pm\frac{\sqrt{3}}{2}i$. 这是两个广义圆围成的单连通区域.
 
-先用莫比乌斯变换把两交点映到 $0$ 与 $\infty$:
+先用 Möbius 变换把两交点映到 $0$ 与 $\infty$:
 
 $$
 w\left(z\right)=\frac{z-\frac{\sqrt{3}}{2}i}{z+\frac{\sqrt{3}}{2}i}.
@@ -206,7 +206,7 @@ $$
 
 幂函数 $w\mapsto{}w^{3}$ 把角域 $\left\{0<\arg{}w<\frac{\pi}{3}\right\}$ 映成上半平面 $\left\{\operatorname{Im}u>0\right\}$.
 
-莫比乌斯变换 $u\mapsto\frac{u-i}{u+i}$ 把上半平面映成开单位圆盘. 故所求映射为
+Möbius 变换 $u\mapsto\frac{u-i}{u+i}$ 把上半平面映成开单位圆盘. 故所求映射为
 
 $$
 F\left(z\right)=\frac{\left(\frac{z-\frac{\sqrt{3}}{2}i}{z+\frac{\sqrt{3}}{2}i}\right)^{3}-i}{\left(\frac{z-\frac{\sqrt{3}}{2}i}{z+\frac{\sqrt{3}}{2}i}\right)^{3}+i}.

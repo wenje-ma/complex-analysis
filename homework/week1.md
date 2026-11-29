@@ -28,9 +28,9 @@
 > 
 > 称具有以下两条性质的点集 $D\subset\mathbb{C}$ (或 $\overline{\mathbb{C}}$) 为区域: (i-1) $D$ 是开集; (i-2) 道路连通性, 即任意 $a,b\in{}D$ 都存在位于 $D$ 中的道路以 $a,b$ 为端点.
 
-> **定理 2.2.6 (若当曲线定理)**
+> **定理 2.2.6 (Jordan 曲线定理)**
 > 
-> 复平面上的任一条若当闭曲线把整个平面分成两个没有公共点的区域: 一个有界的称为它的内区域, 一个无界的称为它的外区域. ## 1.5-1 证明: 若 $\left|z\right|=1$ 且 $z\ne\pm1$, 则 $$\operatorname{Arg}\frac{z-1}{z+1}=\frac{\pi}{2}\;\text{或}\;\frac{3\pi}{2}\quad\left(\bmod2\pi\right).$$ 设 $z=e^{i\theta}$, 则 $z\ne\pm1$ 等价于 $\theta\ne0,\pi\,\left(\bmod2\pi\right)$. 由**定义 1.2.2 (复数的极坐标形式)**, 得 $$\frac{z-1}{z+1}=\frac{e^{i\theta}-1}{e^{i\theta}+1}=\frac{e^{i\theta/2}\left(e^{i\theta/2}-e^{-i\theta/2}\right)}{e^{i\theta/2}\left(e^{i\theta/2}+e^{-i\theta/2}\right)}=\frac{2i\sin\frac{\theta}{2}}{2\cos\frac{\theta}{2}}=i\tan\frac{\theta}{2}.$$ 因 $z\ne\pm1$, 有 $\sin\frac{\theta}{2}\ne0$ 且 $\cos\frac{\theta}{2}\ne0$, 故 $\tan\frac{\theta}{2}\ne0$, 从而 $\frac{z-1}{z+1}=i\tan\frac{\theta}{2}$ 是非零纯虚数. 其辐角当 $\tan\frac{\theta}{2}>0$ 时为 $\frac{\pi}{2}$, 当 $\tan\frac{\theta}{2}<0$ 时为 $\frac{3\pi}{2}$ (均模 $2\pi$). 命题得证. $\blacksquare$
+> 复平面上的任一条 Jordan 闭曲线把整个平面分成两个没有公共点的区域: 一个有界的称为它的内区域, 一个无界的称为它的外区域. ## 1.5-1 证明: 若 $\left|z\right|=1$ 且 $z\ne\pm1$, 则 $$\operatorname{Arg}\frac{z-1}{z+1}=\frac{\pi}{2}\;\text{或}\;\frac{3\pi}{2}\quad\left(\bmod2\pi\right).$$ 设 $z=e^{i\theta}$, 则 $z\ne\pm1$ 等价于 $\theta\ne0,\pi\,\left(\bmod2\pi\right)$. 由**定义 1.2.2 (复数的极坐标形式)**, 得 $$\frac{z-1}{z+1}=\frac{e^{i\theta}-1}{e^{i\theta}+1}=\frac{e^{i\theta/2}\left(e^{i\theta/2}-e^{-i\theta/2}\right)}{e^{i\theta/2}\left(e^{i\theta/2}+e^{-i\theta/2}\right)}=\frac{2i\sin\frac{\theta}{2}}{2\cos\frac{\theta}{2}}=i\tan\frac{\theta}{2}.$$ 因 $z\ne\pm1$, 有 $\sin\frac{\theta}{2}\ne0$ 且 $\cos\frac{\theta}{2}\ne0$, 故 $\tan\frac{\theta}{2}\ne0$, 从而 $\frac{z-1}{z+1}=i\tan\frac{\theta}{2}$ 是非零纯虚数. 其辐角当 $\tan\frac{\theta}{2}>0$ 时为 $\frac{\pi}{2}$, 当 $\tan\frac{\theta}{2}<0$ 时为 $\frac{3\pi}{2}$ (均模 $2\pi$). 命题得证. $\blacksquare$
 
 ## 1.5-3
 
@@ -58,7 +58,7 @@ $\blacksquare$
 
 ## 1.5-5
 
-令 $z_{1},\cdots,z_{n},w_{1},\cdots,w_{n}$ 为复数. 证明下述 (拉格朗日) 等式成立:
+令 $z_{1},\cdots,z_{n},w_{1},\cdots,w_{n}$ 为复数. 证明下述 (Lagrange) 等式成立:
 
 $$
 \left|\sum_{j=1}^{n}z_{j}\overline{w}_{j}\right|^{2}=\left(\sum_{j=1}^{n}\left|z_{j}\right|^{2}\right)\left(\sum_{j=1}^{n}\left|w_{j}\right|^{2}\right)-\sum_{1\le{}j<{}k\le{}n}\left|z_{j}\overline{w}_{k}-z_{k}\overline{w}_{j}\right|^{2}.
@@ -96,7 +96,7 @@ $$
 \left(\sum_{j=1}^{n}\left|z_{j}\right|^{2}\right)\left(\sum_{j=1}^{n}\left|w_{j}\right|^{2}\right)-\sum_{1\le{}j<{}k\le{}n}\left|z_{j}\overline{w}_{k}-z_{k}\overline{w}_{j}\right|^{2}=\sum_{j=1}^{n}\left|z_{j}\right|^{2}\left|w_{j}\right|^{2}+\sum_{j<{}k}\left(z_{j}\overline{w}_{k}\overline{z}_{k}w_{j}+\overline{z}_{j}w_{k}z_{k}\overline{w}_{j}\right)=\sum_{j=1}^{n}\left|z_{j}\right|^{2}\left|w_{j}\right|^{2}+\sum_{j<{}k}\left(z_{j}\overline{z}_{k}\overline{w}_{j}w_{k}+\overline{z}_{j}z_{k}w_{k}\overline{w}_{j}\right).
 $$
 
-上式中 $\sum_{j<{}k}\left(z_{j}\overline{z}_{k}\overline{w}_{j}w_{k}+\overline{z}_{j}z_{k}w_{k}\overline{w}_{j}\right)=\sum_{j\ne{}k}z_{j}\overline{z}_{k}\overline{w}_{j}w_{k}$ (其中 $j<{}k$ 与 $k<{}j$ 的项成对), 故右边等于 $\left|A\right|^{2}$. 拉格朗日等式成立.
+上式中 $\sum_{j<{}k}\left(z_{j}\overline{z}_{k}\overline{w}_{j}w_{k}+\overline{z}_{j}z_{k}w_{k}\overline{w}_{j}\right)=\sum_{j\ne{}k}z_{j}\overline{z}_{k}\overline{w}_{j}w_{k}$ (其中 $j<{}k$ 与 $k<{}j$ 的项成对), 故右边等于 $\left|A\right|^{2}$. Lagrange 等式成立.
 
 $\blacksquare$
 
@@ -194,7 +194,7 @@ $\blacksquare$
 
 ### 解答 2.5-2
 
-先证 $D$ 中收敛于 $z_{0}$ 的任意序列的像收敛. 任取 $D$ 中序列 $\left\{z_{n}\right\}$ 使 $z_{n}\to{}z_{0}$. 因 $f$ 在 $D$ 上一致连续, 对任意 $\varepsilon>0$ 存在 $\delta>0$, 使当 $z,w\in{}D$ 且 $\left|z-w\right|<\delta$ 时有 $\left|f\left(z\right)-f\left(w\right)\right|<\varepsilon$. 又 $\left\{z_{n}\right\}$ 是柯西列, 故存在 $N$ 使当 $m,n\ge{}N$ 时 $\left|z_{m}-z_{n}\right|<\delta$, 从而 $\left|f\left(z_{m}\right)-f\left(z_{n}\right)\right|<\varepsilon$. 因此 $\left\{f\left(z_{n}\right)\right\}$ 是柯西列, 在 $\mathbb{C}$ 中收敛.
+先证 $D$ 中收敛于 $z_{0}$ 的任意序列的像收敛. 任取 $D$ 中序列 $\left\{z_{n}\right\}$ 使 $z_{n}\to{}z_{0}$. 因 $f$ 在 $D$ 上一致连续, 对任意 $\varepsilon>0$ 存在 $\delta>0$, 使当 $z,w\in{}D$ 且 $\left|z-w\right|<\delta$ 时有 $\left|f\left(z\right)-f\left(w\right)\right|<\varepsilon$. 又 $\left\{z_{n}\right\}$ 是 Cauchy 列, 故存在 $N$ 使当 $m,n\ge{}N$ 时 $\left|z_{m}-z_{n}\right|<\delta$, 从而 $\left|f\left(z_{m}\right)-f\left(z_{n}\right)\right|<\varepsilon$. 因此 $\left\{f\left(z_{n}\right)\right\}$ 是 Cauchy 列, 在 $\mathbb{C}$ 中收敛.
 
 再证极限不依赖序列的选取. 设 $z_{n},z_{n}'\in{}D$, $z_{n}\to{}z_{0}$, $z_{n}'\to{}z_{0}$, 且 $f\left(z_{n}\right)\to{}L$, $f\left(z_{n}'\right)\to{}L'$. 构造交错序列 $z_{1},z_{1}',z_{2},z_{2}',\cdots$, 它仍收敛于 $z_{0}$, 故其像收敛, 但它的两个子列分别收敛于 $L$ 与 $L'$, 从而 $L=L'$.
 
@@ -256,13 +256,13 @@ $\blacksquare$
 
 ## 2.5-8
 
-令 $K\subset\mathbb{C}$ 是有界连通闭集. 证明: 对于任意 $\varepsilon>0$, 都存在若当闭曲线 $\gamma$ 使得 $K$ 包含在 $\gamma$ 的内部区域而且 $\operatorname{dist}\left(K,\gamma\right)<\varepsilon$.
+令 $K\subset\mathbb{C}$ 是有界连通闭集. 证明: 对于任意 $\varepsilon>0$, 都存在 Jordan 闭曲线 $\gamma$ 使得 $K$ 包含在 $\gamma$ 的内部区域而且 $\operatorname{dist}\left(K,\gamma\right)<\varepsilon$.
 
 ### 解答 2.5-8
 
 $K$ 有界闭, 故紧. 取 $\eta>0$ 待定, 令 $K_{\eta}=\left\{z\in\mathbb{C}:\operatorname{dist}\left(z,K\right)\le\eta\right\}$ 为 $K$ 的闭 $\eta$-邻域. $K_{\eta}$ 仍是紧集, 且 $K\subset{}K_{\eta}^{\circ}$ (即 $K$ 含于 $K_{\eta}$ 的内部), 因为对每个 $k\in{}K$ 都存在以 $k$ 为中心的开圆盘含于 $K_{\eta}$.
 
-将复平面用边长 $\delta$ 的方格网覆盖, 取所有与 $K_{\eta}$ 相交的闭方格并成集合 $P$. 因 $K_{\eta}$ 紧, 与它相交的方格至多有限个, 故 $P$ 是有限个闭方格的并. 又 $K_{\eta}$ 连通 (由 $K$ 连通, 其 $\eta$-管状邻域连通), 当 $\delta$ 充分小时, 这些方格沿 $K_{\eta}$ 依次相接, 故 $P$ 连通. 取 $P$ 的外边界 $\gamma=\partial_{\text{外}}P$ (由最外层的方格边组成的简单闭折线), 则 $\gamma$ 是一条若当闭曲线 (**定理 2.2.6 (若当曲线定理)**).
+将复平面用边长 $\delta$ 的方格网覆盖, 取所有与 $K_{\eta}$ 相交的闭方格并成集合 $P$. 因 $K_{\eta}$ 紧, 与它相交的方格至多有限个, 故 $P$ 是有限个闭方格的并. 又 $K_{\eta}$ 连通 (由 $K$ 连通, 其 $\eta$-管状邻域连通), 当 $\delta$ 充分小时, 这些方格沿 $K_{\eta}$ 依次相接, 故 $P$ 连通. 取 $P$ 的外边界 $\gamma=\partial_{\text{外}}P$ (由最外层的方格边组成的简单闭折线), 则 $\gamma$ 是一条 Jordan 闭曲线 (**定理 2.2.6 (Jordan 曲线定理)**).
 
 因 $P\supset{}K_{\eta}\supset{}K$ 且 $K_{\eta}\subset{}P^{\circ}$, 故 $K$ 包含在 $\gamma$ 的内部区域. 对 $P$ 中任一方格, 因它包含 $K_{\eta}$ 的某点, 其上任意点到 $K_{\eta}$ 的距离不超过方格对角长 $\sqrt{2}\,\delta$, 从而到 $K$ 的距离不超过 $\sqrt{2}\,\delta+\eta$. 特别地, 对任意 $z\in\gamma\subset{}P$,
 
@@ -290,7 +290,7 @@ $$
 
 其次, $\mathbb{C}\setminus{}D=\left\{z\in\mathbb{C}:\left|z\right|\le1\right\}$ 是闭单位圆盘, 显然连通.
 
-最后, $D$ 不是单连通的: 圆周 $\gamma\left(t\right)=2e^{it}$, $t\in\left[0,2\pi\right]$, 位于 $D$ 内且是若当闭曲线, 其内区域 $\left\{\left|z\right|<2\right\}$ 包含闭单位圆盘 $\left\{\left|z\right|\le1\right\}\subset\mathbb{C}\setminus{}D$, 故 $\left\{\left|z\right|<2\right\}\not\subset{}D$. 由**定义 2.2.7 (单连通与多连通性)**, $D$ 不是单连通的.
+最后, $D$ 不是单连通的: 圆周 $\gamma\left(t\right)=2e^{it}$, $t\in\left[0,2\pi\right]$, 位于 $D$ 内且是 Jordan 闭曲线, 其内区域 $\left\{\left|z\right|<2\right\}$ 包含闭单位圆盘 $\left\{\left|z\right|\le1\right\}\subset\mathbb{C}\setminus{}D$, 故 $\left\{\left|z\right|<2\right\}\not\subset{}D$. 由**定义 2.2.7 (单连通与多连通性)**, $D$ 不是单连通的.
 
 综上, $D=\left\{z:\left|z\right|>1\right\}$ 满足要求.
 

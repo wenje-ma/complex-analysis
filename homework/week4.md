@@ -4,9 +4,9 @@
 > 
 > 称 $f$ 在 $z$ 处 $\mathbb{R}$-可微 (或 $\mathbb{C}$-可微), 若 $\Delta{}f=\ell\left(\Delta{}z\right)+o\left(\left|\Delta{}z\right|\right)$, 其中 $\ell$ 为 $\mathbb{R}$-线性 (或 $\mathbb{C}$-线性) 函数.
 
-> **定理 3.2.4 (柯西-黎曼方程)**
+> **定理 3.2.4 (Cauchy-Riemann 方程)**
 > 
-> $f$ 在 $z$ 处 $\mathbb{C}$-可微当且仅当 $f$ 在 $z$ 处 $\mathbb{R}$-可微且 $\frac{\partial{}f}{\partial\overline{z}}=0$; 这也等价于 $u,v$ 满足柯西-黎曼方程.
+> $f$ 在 $z$ 处 $\mathbb{C}$-可微当且仅当 $f$ 在 $z$ 处 $\mathbb{R}$-可微且 $\frac{\partial{}f}{\partial\overline{z}}=0$; 这也等价于 $u,v$ 满足 Cauchy-Riemann 方程.
 
 > **定义 7.2.1 (原函数)**
 > 
@@ -16,13 +16,13 @@
 > 
 > 单连通区域上的全纯函数都有原函数, 且 $\int_{\gamma}f\,dz=F\left(\gamma\left(b\right)\right)-F\left(\gamma\left(a\right)\right)$.
 
-> **定理 8.3.1 (柯西积分公式)**
+> **定理 8.3.1 (Cauchy 积分公式)**
 > 
-> 若 $f$ 在含若当闭曲线 $\gamma$ 及其内区域的区域上全纯, $z$ 在 $\gamma$ 的内区域, 则 $f\left(z\right)=\frac{1}{2\pi{}i}\int_{\gamma}\frac{f\left(\zeta\right)}{\zeta-z}\,d\zeta$.
+> 若 $f$ 在含 Jordan 闭曲线 $\gamma$ 及其内区域的区域上全纯, $z$ 在 $\gamma$ 的内区域, 则 $f\left(z\right)=\frac{1}{2\pi{}i}\int_{\gamma}\frac{f\left(\zeta\right)}{\zeta-z}\,d\zeta$.
 
 > **定理 8.3.3 (高阶导数公式)**
 > 
-> 若 $f$ 在单连通区域 $D$ 上全纯, $\gamma$ 是 $D$ 内的分段光滑若当闭曲线, $z$ 在其内区域, 则 $f$ 在 $z$ 处有任意阶导数且 $f^{\left(n\right)}\left(z\right)=\frac{n!}{2\pi{}i}\int_{\gamma}\frac{f\left(\zeta\right)}{\left(\zeta-z\right)^{n+1}}\,d\zeta,\quad{}n\ge1$. $f^{\left(n\right)}\left(z\right)=\frac{n!}{2\pi{}i}\int_{\gamma}\frac{f\left(\zeta\right)}{\left(\zeta-z\right)^{n+1}}\,d\zeta$.
+> 若 $f$ 在单连通区域 $D$ 上全纯, $\gamma$ 是 $D$ 内的分段光滑 Jordan 闭曲线, $z$ 在其内区域, 则 $f$ 在 $z$ 处有任意阶导数且 $f^{\left(n\right)}\left(z\right)=\frac{n!}{2\pi{}i}\int_{\gamma}\frac{f\left(\zeta\right)}{\left(\zeta-z\right)^{n+1}}\,d\zeta,\quad{}n\ge1$. $f^{\left(n\right)}\left(z\right)=\frac{n!}{2\pi{}i}\int_{\gamma}\frac{f\left(\zeta\right)}{\left(\zeta-z\right)^{n+1}}\,d\zeta$.
 
 > **定理 9.3.2 (恒等定理)**
 > 
@@ -34,7 +34,7 @@
 
 ### 解答 7.4-1
 
-(i) 由帕塞瓦尔等式 (傅里叶级数), $P\left(e^{i\theta}\right)=\sum_{j=0}^{n}a_{j}e^{ij\theta}$ ($a_{n}=1$),
+(i) 由 Parseval 等式 (Fourier 级数), $P\left(e^{i\theta}\right)=\sum_{j=0}^{n}a_{j}e^{ij\theta}$ ($a_{n}=1$),
 
 $$
 \frac{1}{2\pi}\int_{0}^{2\pi}\left|P\left(e^{i\theta}\right)\right|^{2}\,d\theta=\sum_{j=0}^{n}\left|a_{j}\right|^{2}\ge\left|a_{n}\right|^{2}=1.
@@ -42,7 +42,7 @@ $$
 
 若 $\left|P\left(e^{i\theta}\right)\right|<1$ 于一切 $\theta$, 则左边 $<1$, 矛盾. 故存在 $\theta$ 使 $\left|P\left(e^{i\theta}\right)\right|\ge1$, 即 $\max_{\left|z\right|=1}\left|P\left(z\right)\right|\ge1$.
 
-(ii) 不存在. 在 $\left|z\right|=1$ 上, $P\left(z\right)-\frac{1}{z^{2}}=\sum_{j=1}^{n}a_{j}z^{j}-z^{-2}$, 其 $z^{-2}$ 项系数为 $-1$. 由帕塞瓦尔等式,
+(ii) 不存在. 在 $\left|z\right|=1$ 上, $P\left(z\right)-\frac{1}{z^{2}}=\sum_{j=1}^{n}a_{j}z^{j}-z^{-2}$, 其 $z^{-2}$ 项系数为 $-1$. 由 Parseval 等式,
 
 $$
 \frac{1}{2\pi}\int_{0}^{2\pi}\left|P\left(e^{i\theta}\right)-e^{-2i\theta}\right|^{2}d\theta=\sum_{j=1}^{n}\left|a_{j}\right|^{2}+1\ge1.
@@ -64,7 +64,7 @@ $$
 \int_{\left|z\right|=1}\left(z+\frac{1}{z}\right)^{2n}\frac{1}{z}\,dz=2\pi{}i\binom{2n}{n}.
 $$
 
-(ii) 在 $\left\{\left|z\right|=r\right\}$ 内 ($\left|a\right|<{}r<\left|b\right|$) 只有简单极点 $z=a$, 其留数为 $\frac{1}{a-b}$. 由留数定理 (柯西积分),
+(ii) 在 $\left\{\left|z\right|=r\right\}$ 内 ($\left|a\right|<{}r<\left|b\right|$) 只有简单极点 $z=a$, 其留数为 $\frac{1}{a-b}$. 由留数定理 (Cauchy 积分),
 
 $$
 \int_{\left|z\right|=r}\frac{1}{\left(z-a\right)\left(z-b\right)}\,dz=2\pi{}i\cdot\frac{1}{a-b}.
@@ -78,7 +78,7 @@ $\blacksquare$
 
 ### 解答 7.4-5
 
-$e^{\frac1z}=\sum_{n=0}^{+\infty}\frac{1}{n!}\frac{1}{z^{n}}$ (洛朗展开, $z\ne0$). 它的一个原函数 (含沿道路的连续分支) 为
+$e^{\frac1z}=\sum_{n=0}^{+\infty}\frac{1}{n!}\frac{1}{z^{n}}$ (Laurent 展开, $z\ne0$). 它的一个原函数 (含沿道路的连续分支) 为
 
 $$
 F\left(z\right):=z+\log{}z+\sum_{n=2}^{+\infty}\frac{1}{n!}\frac{z^{1-n}}{1-n},
@@ -168,7 +168,7 @@ $$
 \int_{\left|z-a\right|=\varepsilon}f\left(z\right)\,dz=2\pi{}i\varepsilon^{2}\frac{\partial{}f}{\partial\overline{z}}\left(a\right)+o\left(\varepsilon^{2}\right).
 $$
 
-由题设左边对任意 $\varepsilon>0$ 为零, 两边除以 $\varepsilon^{2}$ 令 $\varepsilon\to0$, 得 $\frac{\partial{}f}{\partial\overline{z}}\left(a\right)=0$. 因 $a\in\mathbb{C}$ 任意, $\frac{\partial{}f}{\partial\overline{z}}\equiv0$ 在 $\mathbb{C}$ 上, 由**定理 3.2.4 (柯西-黎曼方程)**, $f$ 在 $\mathbb{C}$ 上全纯.
+由题设左边对任意 $\varepsilon>0$ 为零, 两边除以 $\varepsilon^{2}$ 令 $\varepsilon\to0$, 得 $\frac{\partial{}f}{\partial\overline{z}}\left(a\right)=0$. 因 $a\in\mathbb{C}$ 任意, $\frac{\partial{}f}{\partial\overline{z}}\equiv0$ 在 $\mathbb{C}$ 上, 由**定理 3.2.4 (Cauchy-Riemann 方程)**, $f$ 在 $\mathbb{C}$ 上全纯.
 
 $\blacksquare$
 
@@ -208,11 +208,11 @@ $\blacksquare$
 
 ## 8.4-8
 
-令 $D\subset\mathbb{C}$ 是分段光滑若当闭曲线的外区域, $f$ 为 $D$ 上的全纯函数, 而且 $\lim_{z\to\infty}f\left(z\right)=A\in\mathbb{C}$. 证明: $\forall{}z\in{}D$, $f\left(z\right)=-\frac{1}{2\pi{}i}\int_{\partial{}D}\frac{f\left(\zeta\right)}{\zeta-z}\,d\zeta+A$, 其中 $\partial{}D$ 为逆时针定向.
+令 $D\subset\mathbb{C}$ 是分段光滑 Jordan 闭曲线的外区域, $f$ 为 $D$ 上的全纯函数, 而且 $\lim_{z\to\infty}f\left(z\right)=A\in\mathbb{C}$. 证明: $\forall{}z\in{}D$, $f\left(z\right)=-\frac{1}{2\pi{}i}\int_{\partial{}D}\frac{f\left(\zeta\right)}{\zeta-z}\,d\zeta+A$, 其中 $\partial{}D$ 为逆时针定向.
 
 ### 解答 8.4-8
 
-固定 $z\in{}D$. 取 $R$ 充分大使 $z$ 与 $\partial{}D$ 都落在 $\left\{\left|w\right|<{}R\right\}$ 内. 记 $\Gamma_{R}$ 为逆时针圆周 $\left|\zeta\right|=R$, 则 $f$ 在 $\Gamma_{R}$ 与 $\partial{}D$ 围成的环形区域 (含边界) 上全纯. 由**定理 8.3.1 (柯西积分公式)** 对环形区域 (或分别在内外边界上应用),
+固定 $z\in{}D$. 取 $R$ 充分大使 $z$ 与 $\partial{}D$ 都落在 $\left\{\left|w\right|<{}R\right\}$ 内. 记 $\Gamma_{R}$ 为逆时针圆周 $\left|\zeta\right|=R$, 则 $f$ 在 $\Gamma_{R}$ 与 $\partial{}D$ 围成的环形区域 (含边界) 上全纯. 由**定理 8.3.1 (Cauchy 积分公式)** 对环形区域 (或分别在内外边界上应用),
 
 $$
 f\left(z\right)=\frac{1}{2\pi{}i}\int_{\Gamma_{R}}\frac{f\left(\zeta\right)}{\zeta-z}\,d\zeta-\frac{1}{2\pi{}i}\int_{\partial{}D}\frac{f\left(\zeta\right)}{\zeta-z}\,d\zeta.
@@ -237,7 +237,7 @@ $\blacksquare$
 
 ## 8.4-10
 
-(泰勒展开与积分余项) 令 $D\subset\mathbb{C}$ 是区域而 $f$ 为 $D$ 上的全纯函数. 证明: 对于任意 $z_{0},z_{1}\in{}D$ 和 $D$ 上连接 $z_{0}$ 和 $z_{1}$ 的光滑道路 $\gamma$ (即 $\gamma\left(0\right)=z_{0}$ 和 $\gamma\left(1\right)=z_{1}$), 都有
+(Taylor 展开与积分余项) 令 $D\subset\mathbb{C}$ 是区域而 $f$ 为 $D$ 上的全纯函数. 证明: 对于任意 $z_{0},z_{1}\in{}D$ 和 $D$ 上连接 $z_{0}$ 和 $z_{1}$ 的光滑道路 $\gamma$ (即 $\gamma\left(0\right)=z_{0}$ 和 $\gamma\left(1\right)=z_{1}$), 都有
 
 $$
 f\left(z_{1}\right)=f\left(z_{0}\right)+\sum_{k=1}^{n}\frac{f^{\left(k\right)}\left(z_{0}\right)}{k!}\left(z_{1}-z_{0}\right)^{k}+\frac{1}{n!}\int_{\gamma}\left(z_{1}-\zeta\right)^{n}f^{\left(n+1\right)}\left(\zeta\right)\,d\zeta,\quad\forall{}n\in\mathbb{N}.

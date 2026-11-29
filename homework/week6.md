@@ -8,7 +8,7 @@
 > 
 > 非常值的全纯函数把区域映成区域.
 
-> **定理 10.3.1 (施瓦茨引理)**
+> **定理 10.3.1 (Schwarz 引理)**
 > 
 > 若 $f:\mathbb{D}\to\mathbb{D}$ 全纯且 $f\left(0\right)=0$, 则 $\left|f\left(z\right)\right|\le\left|z\right|$ 且 $\left|f'\left(0\right)\right|\le1$; 等号当且仅当 $f\left(z\right)=e^{i\theta}z$.
 
@@ -16,7 +16,7 @@
 > 
 > 对 $a\in\mathbb{D}$, 称 $\phi_{a}\left(z\right)=\frac{z-a}{1-\overline{a}z}$ 它是 $\mathbb{D}$ 的自同构, $\phi_{a}\left(a\right)=0$, 且 $\left|\phi_{a}\left(e^{i\theta}\right)\right|=1$.
 
-> **定理 10.3.4 (施瓦茨-皮克引理)**
+> **定理 10.3.4 (Schwarz-Pick 引理)**
 > 
 > 对 $\mathbb{D}\to\mathbb{D}$ 的全纯 $f$, $\left|\frac{f\left(z\right)-f\left(w\right)}{1-\overline{f\left(w\right)}f\left(z\right)}\right|\le\left|\frac{z-w}{1-\overline{w}z}\right|$; 微分形式为 $\frac{\left|f'\left(z\right)\right|}{1-\left|f\left(z\right)\right|^{2}}\le\frac{1}{1-\left|z\right|^{2}}$, 等号当且仅当 $f\in\operatorname{auto}\left(\mathbb{D}\right)$.
 
@@ -24,13 +24,13 @@
 > 
 > 称全纯函数列 $\left\{f_{n}\right\}$ 在区域 $\Omega$ 上内紧收敛到 $f$, 若它在 $\Omega$ 的任意紧子集上都一致收敛到 $f$.
 
-> **定理 11.1.2 (魏尔斯特拉斯定理)**
+> **定理 11.1.2 (Weierstrass 定理)**
 > 
 > 若 $\left\{f_{n}\right\}$ 在 $\Omega$ 上内紧一致收敛到连续函数 $f$, 则 $f$ 在 $\Omega$ 上全纯.
 
-> **定理 11.1.3 (蒙泰尔定理)**
+> **定理 11.1.3 (Montel 定理)**
 > 
-> 若全纯函数列 $\left\{f_{n}\right\}$ 在区域 $D$ 的任意紧子集上一致有界, 则存在子列在 $D$ 上内紧一致收敛. ## 10.4-10 令 $\mathbb{D}=\left\{\left|z\right|<1\right\}$, $f:\mathbb{D}\to\mathbb{D}$ 是不为常值的全纯函数. 证明: $$\frac{\left|f\left(0\right)\right|-\left|z\right|}{1+\left|f\left(0\right)\right|\left|z\right|}\le\left|f\left(z\right)\right|\le\frac{\left|f\left(0\right)\right|+\left|z\right|}{1-\left|f\left(0\right)\right|\left|z\right|},\quad\forall\left|z\right|<1.$$ 记 $a=f\left(0\right)$, $t=\left|a\right|$. 由**定义 10.3.2 (布拉施克因子)**, $\phi_{a}\left(w\right)=\frac{w-a}{1-\overline{a}w}$ 是 $\mathbb{D}$ 的自同构且 $\phi_{a}\left(a\right)=0$. 于是 $\phi_{a}\circ{}f:\mathbb{D}\to\mathbb{D}$ 全纯, 且 $\left(\phi_{a}\circ{}f\right)\left(0\right)=0$. 由**定理 10.3.1 (施瓦茨引理)**: $$\left|\frac{f\left(z\right)-a}{1-\overline{a}f\left(z\right)}\right|\le\left|z\right|.$$ 令 $u=f\left(z\right)$, 则 $\left|u\right|<1$. 由 $\left|u-a\right|\le\left|z\right|\left|1-\overline{a}u\right|\le\left|z\right|\left(1+t\left|u\right|\right)$ 与 $\left|u-a\right|\ge\left|\right|u\left|-t\right|$, 得 $$\left|\right|u\left|-t\right|\le\left|z\right|\left(1+t\left|u\right|\right).$$ 分两种情形: 若 $\left|u\right|\le{}t$, 则 $t-\left|u\right|\le\left|z\right|\left(1+t\left|u\right|\right)$, 移项得 $\left|u\right|\left(1+t\left|z\right|\right)\ge{}t-\left|z\right|$, 即 $$\left|u\right|\ge\frac{t-\left|z\right|}{1+t\left|z\right|}.$$ 若 $\left|u\right|\ge{}t$, 则 $\left|u\right|-t\le\left|z\right|\left(1+t\left|u\right|\right)$, 移项得 $\left|u\right|\left(1-t\left|z\right|\right)\le{}t+\left|z\right|$, 即 $$\left|u\right|\le\frac{t+\left|z\right|}{1-t\left|z\right|}.$$ 合并即得 $$\frac{\left|f\left(0\right)\right|-\left|z\right|}{1+\left|f\left(0\right)\right|\left|z\right|}\le\left|f\left(z\right)\right|\le\frac{\left|f\left(0\right)\right|+\left|z\right|}{1-\left|f\left(0\right)\right|\left|z\right|}.$$ $\blacksquare$
+> 若全纯函数列 $\left\{f_{n}\right\}$ 在区域 $D$ 的任意紧子集上一致有界, 则存在子列在 $D$ 上内紧一致收敛. ## 10.4-10 令 $\mathbb{D}=\left\{\left|z\right|<1\right\}$, $f:\mathbb{D}\to\mathbb{D}$ 是不为常值的全纯函数. 证明: $$\frac{\left|f\left(0\right)\right|-\left|z\right|}{1+\left|f\left(0\right)\right|\left|z\right|}\le\left|f\left(z\right)\right|\le\frac{\left|f\left(0\right)\right|+\left|z\right|}{1-\left|f\left(0\right)\right|\left|z\right|},\quad\forall\left|z\right|<1.$$ 记 $a=f\left(0\right)$, $t=\left|a\right|$. 由**定义 10.3.2 (布拉施克因子)**, $\phi_{a}\left(w\right)=\frac{w-a}{1-\overline{a}w}$ 是 $\mathbb{D}$ 的自同构且 $\phi_{a}\left(a\right)=0$. 于是 $\phi_{a}\circ{}f:\mathbb{D}\to\mathbb{D}$ 全纯, 且 $\left(\phi_{a}\circ{}f\right)\left(0\right)=0$. 由**定理 10.3.1 (Schwarz 引理)**: $$\left|\frac{f\left(z\right)-a}{1-\overline{a}f\left(z\right)}\right|\le\left|z\right|.$$ 令 $u=f\left(z\right)$, 则 $\left|u\right|<1$. 由 $\left|u-a\right|\le\left|z\right|\left|1-\overline{a}u\right|\le\left|z\right|\left(1+t\left|u\right|\right)$ 与 $\left|u-a\right|\ge\left|\right|u\left|-t\right|$, 得 $$\left|\right|u\left|-t\right|\le\left|z\right|\left(1+t\left|u\right|\right).$$ 分两种情形: 若 $\left|u\right|\le{}t$, 则 $t-\left|u\right|\le\left|z\right|\left(1+t\left|u\right|\right)$, 移项得 $\left|u\right|\left(1+t\left|z\right|\right)\ge{}t-\left|z\right|$, 即 $$\left|u\right|\ge\frac{t-\left|z\right|}{1+t\left|z\right|}.$$ 若 $\left|u\right|\ge{}t$, 则 $\left|u\right|-t\le\left|z\right|\left(1+t\left|u\right|\right)$, 移项得 $\left|u\right|\left(1-t\left|z\right|\right)\le{}t+\left|z\right|$, 即 $$\left|u\right|\le\frac{t+\left|z\right|}{1-t\left|z\right|}.$$ 合并即得 $$\frac{\left|f\left(0\right)\right|-\left|z\right|}{1+\left|f\left(0\right)\right|\left|z\right|}\le\left|f\left(z\right)\right|\le\frac{\left|f\left(0\right)\right|+\left|z\right|}{1-\left|f\left(0\right)\right|\left|z\right|}.$$ $\blacksquare$
 
 ## 10.4-2
 
@@ -64,7 +64,7 @@ $\blacksquare$
 
 ## 10.4-6
 
-(阿达马三圆定理) 令 $0<{}r<{}R$, $f$ 是在闭圆环 $\left\{z\in\mathbb{C}:r\le\left|z\right|\le{}R\right\}$ 上的全纯函数. 令 $M\left(\rho\right)=\sup_{\theta\in\left[0,2\pi\right]}\left|f\left(\rho{}e^{i\theta}\right)\right|$, $\forall\rho\in\left[r,R\right]$. 证明: 对于任意 $s\in\left[0,1\right]$, 都有 $M\left(r^{s}R^{1-s}\right)\le{}M\left(r\right)^{s}M\left(R\right)^{1-s}$.
+(Hadamard 三圆定理) 令 $0<{}r<{}R$, $f$ 是在闭圆环 $\left\{z\in\mathbb{C}:r\le\left|z\right|\le{}R\right\}$ 上的全纯函数. 令 $M\left(\rho\right)=\sup_{\theta\in\left[0,2\pi\right]}\left|f\left(\rho{}e^{i\theta}\right)\right|$, $\forall\rho\in\left[r,R\right]$. 证明: 对于任意 $s\in\left[0,1\right]$, 都有 $M\left(r^{s}R^{1-s}\right)\le{}M\left(r\right)^{s}M\left(R\right)^{1-s}$.
 
 ### 解答 10.4-6
 
@@ -144,7 +144,7 @@ $\blacksquare$
 
 ### 解答 11.3-4
 
-由**定理 11.1.2 (魏尔斯特拉斯定理)**, $g$ 在 $D$ 上全纯. 因 $g_{n}\left(D\right)\subset{}D$ 且 $g_{n}\to{}g$, 对每个 $z\in{}D$, $g\left(z\right)\in\overline{D}$ (闭包). 故 $g\left(D\right)\subset\overline{D}$.
+由**定理 11.1.2 (Weierstrass 定理)**, $g$ 在 $D$ 上全纯. 因 $g_{n}\left(D\right)\subset{}D$ 且 $g_{n}\to{}g$, 对每个 $z\in{}D$, $g\left(z\right)\in\overline{D}$ (闭包). 故 $g\left(D\right)\subset\overline{D}$.
 
 若 $g$ 不是常值, 由**定理 10.1.4 (开映射定理)**, $g\left(D\right)$ 是开集. 又 $g\left(D\right)\subset\overline{D}$ 且 $g\left(D\right)$ 非空开, 若 $g\left(D\right)$ 含有 $\partial{}D$ 的点, 则 $g\left(D\right)$ 不可能是开集 (因 $g\left(D\right)$ 中的点应被 $g\left(D\right)$ 内的小邻域包含, 但 $\partial{}D$ 附近的小邻域不全含于 $\overline{D}$). 故 $g\left(D\right)\subset{}D$.
 
@@ -154,13 +154,13 @@ $\blacksquare$
 
 ## 11.3-5
 
-(维塔利-波特定理) 令 $\left\{f_{n}\right\}$ 是区域 $D\subset\mathbb{C}$ 上的全纯函数序列且在 $D$ 上的任意紧子集上都是一致有界的. 给定序列 $z_{m}\in{}D$ 且 $z_{m}\to{}z_{\infty}\in{}D$. 假设 $\lim_{n\to\infty}f_{n}\left(z_{m}\right)=w_{m}$, $\forall{}m\in\mathbb{N}$. 证明: 存在 $D$ 上的全纯函数 $f$ 使得 $f_{n}$ 在 $D$ 上内紧一致收敛到 $f$.
+(Vitali-Porter 定理) 令 $\left\{f_{n}\right\}$ 是区域 $D\subset\mathbb{C}$ 上的全纯函数序列且在 $D$ 上的任意紧子集上都是一致有界的. 给定序列 $z_{m}\in{}D$ 且 $z_{m}\to{}z_{\infty}\in{}D$. 假设 $\lim_{n\to\infty}f_{n}\left(z_{m}\right)=w_{m}$, $\forall{}m\in\mathbb{N}$. 证明: 存在 $D$ 上的全纯函数 $f$ 使得 $f_{n}$ 在 $D$ 上内紧一致收敛到 $f$.
 
 ### 解答 11.3-5
 
-按**定义 11.1.1 (内紧收敛)**, **定理 11.1.3 (蒙泰尔定理)**, $\left\{f_{n}\right\}$ 在 $D$ 上正规: 任意子列含有在 $D$ 上内紧一致收敛的子列. 设 $f_{n_{k}}\to{}f$ 内紧一致, 由**定理 11.1.2 (魏尔斯特拉斯定理)** $f$ 在 $D$ 上全纯. 对每个 $m$, 由 $f_{n_{k}}\to{}f$ 一致于 $\left\{z_{m}\right\}$ 附近及条件 $\lim_{n}f_{n}\left(z_{m}\right)=w_{m}$, 得 $f\left(z_{m}\right)=w_{m}$.
+按**定义 11.1.1 (内紧收敛)**, **定理 11.1.3 (Montel 定理)**, $\left\{f_{n}\right\}$ 在 $D$ 上正规: 任意子列含有在 $D$ 上内紧一致收敛的子列. 设 $f_{n_{k}}\to{}f$ 内紧一致, 由**定理 11.1.2 (Weierstrass 定理)** $f$ 在 $D$ 上全纯. 对每个 $m$, 由 $f_{n_{k}}\to{}f$ 一致于 $\left\{z_{m}\right\}$ 附近及条件 $\lim_{n}f_{n}\left(z_{m}\right)=w_{m}$, 得 $f\left(z_{m}\right)=w_{m}$.
 
-现在证明整个序列收敛到 $f$. 若不然, 存在紧集 $K\subset{}D$, $\varepsilon>0$ 及子列 $f_{n'_{j}}$ 使得 $\sup_{K}\left|f_{n'_{j}}-f\right|\ge\varepsilon$. 由蒙泰尔, $f_{n'_{j}}$ 有子列内紧收敛到某全纯 $\widetilde{f}$. 则 $\widetilde{f}\left(z_{m}\right)=w_{m}=f\left(z_{m}\right)$ 对一切 $m$ 成立; 因 $z_{m}\to{}z_{\infty}\in{}D$ 有聚点, 由**定理 9.3.2 (恒等定理)** $\widetilde{f}=f$. 这与 $\sup_{K}\left|f_{n'_{j}}-f\right|\ge\varepsilon$ 且 $f_{n'_{j}}\to{}f$ 于 $K$ 矛盾. 故 $f_{n}\to{}f$ 在 $D$ 上内紧一致收敛.
+现在证明整个序列收敛到 $f$. 若不然, 存在紧集 $K\subset{}D$, $\varepsilon>0$ 及子列 $f_{n'_{j}}$ 使得 $\sup_{K}\left|f_{n'_{j}}-f\right|\ge\varepsilon$. 由 Montel, $f_{n'_{j}}$ 有子列内紧收敛到某全纯 $\widetilde{f}$. 则 $\widetilde{f}\left(z_{m}\right)=w_{m}=f\left(z_{m}\right)$ 对一切 $m$ 成立; 因 $z_{m}\to{}z_{\infty}\in{}D$ 有聚点, 由**定理 9.3.2 (恒等定理)** $\widetilde{f}=f$. 这与 $\sup_{K}\left|f_{n'_{j}}-f\right|\ge\varepsilon$ 且 $f_{n'_{j}}\to{}f$ 于 $K$ 矛盾. 故 $f_{n}\to{}f$ 在 $D$ 上内紧一致收敛.
 
 $\blacksquare$
 
@@ -176,7 +176,7 @@ $$
 \operatorname{Area}\left(f\left(D\right)\right)=\iint_{D}\left|\det{}J_{f}\left(x,y\right)\right|\,dx\,dy,
 $$
 
-其中 $J_{f}=\begin{bmatrix}u_{x}&u_{y}\\v_{x}&v_{y}\end{bmatrix}$ 为雅可比矩阵. 由柯西-黎曼方程 $u_{x}=v_{y}$, $u_{y}=-v_{x}$,
+其中 $J_{f}=\begin{bmatrix}u_{x}&u_{y}\\v_{x}&v_{y}\end{bmatrix}$ 为 Jacobi 矩阵. 由 Cauchy-Riemann 方程 $u_{x}=v_{y}$, $u_{y}=-v_{x}$,
 
 $$
 \det{}J_{f}=u_{x}v_{y}-u_{y}v_{x}=u_{x}^{2}+u_{y}^{2}=\left|f'\left(z\right)\right|^{2}.
@@ -208,7 +208,7 @@ $$
 \left|P_{n}\left(z\right)-P_{n-1}\left(z\right)\right|=\left|P_{n-1}\left(z\right)\right|\left|f_{n}\left(z\right)-1\right|\le{}e^{C}c_{n}.
 $$
 
-因 $\sum{}c_{n}$ 收敛, $\sum\left|P_{n}-P_{n-1}\right|$ 在 $\Omega$ 上一致收敛, 故 $P_{n}\to{}f$ 在 $\Omega$ 上一致. 由**定理 11.1.2 (魏尔斯特拉斯定理)**, $f$ 在 $\Omega$ 上全纯.
+因 $\sum{}c_{n}$ 收敛, $\sum\left|P_{n}-P_{n-1}\right|$ 在 $\Omega$ 上一致收敛, 故 $P_{n}\to{}f$ 在 $\Omega$ 上一致. 由**定理 11.1.2 (Weierstrass 定理)**, $f$ 在 $\Omega$ 上全纯.
 
 (ii) 取 $N_{0}$ 充分大使 $\sum_{n>N_{0}}c_{n}<\frac{1}{2}$. 对 $n>N_{0}$, $\left|f_{n}\left(z\right)-1\right|\le{}c_{n}$, 取 $c_{n}$ 充分小 (由收敛性) 使 $f_{n}\left(z\right)\ne0$; 且 $\left|P_{n}\left(z\right)\right|\ge\prod_{k=1}^{n}\left(1-c_{k}\right)>0$ 局部, 故 $f$ 在 $\Omega$ 上不取零值. 因 $P_{n}\to{}f$ 内紧一致且局部 $P_{n}\ne0$, 对数导数 $\frac{P_{n}'}{P_{n}}\to\frac{f'}{f}$ 内紧一致. 而对有限乘积,
 

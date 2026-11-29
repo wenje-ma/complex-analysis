@@ -1,22 +1,22 @@
 # week8
 
-> **定理 8.3.1 (柯西积分公式)**
+> **定理 8.3.1 (Cauchy 积分公式)**
 > 
-> 若 $f$ 在含若当闭曲线 $\gamma$ 及其内区域的区域上全纯, $z$ 在 $\gamma$ 的内区域, 则 $f\left(z\right)=\frac{1}{2\pi{}i}\oint_{\gamma}\frac{f\left(\zeta\right)}{\zeta-z}\,d\zeta$.
+> 若 $f$ 在含 Jordan 闭曲线 $\gamma$ 及其内区域的区域上全纯, $z$ 在 $\gamma$ 的内区域, 则 $f\left(z\right)=\frac{1}{2\pi{}i}\oint_{\gamma}\frac{f\left(\zeta\right)}{\zeta-z}\,d\zeta$.
 
 > **定理 10.1.1 (最大模原理)**
 > 
 > 若区域 $D$ 上的全纯函数 $f$ 的模 $\left|f\right|$ 在 $z_{0}\in{}D$ 处有局部极大值, 则 $f$ 在 $D$ 上为常值.
 
-> **定义 13.1.3 (洛朗级数)**
+> **定义 13.1.3 (Laurent 级数)**
 > 
-> $f$ 在圆环 $A\left(a;r;R\right)$ 上的洛朗级数为 $\sum_{n=-\infty}^{+\infty}c_{n}\left(z-a\right)^{n}$, 其中正则部 $\sum_{n\ge0}c_{n}\left(z-a\right)^{n}$, 主部 $\sum_{n<0}c_{n}\left(z-a\right)^{n}$.
+> $f$ 在圆环 $A\left(a;r;R\right)$ 上的 Laurent 级数为 $\sum_{n=-\infty}^{+\infty}c_{n}\left(z-a\right)^{n}$, 其中正则部 $\sum_{n\ge0}c_{n}\left(z-a\right)^{n}$, 主部 $\sum_{n<0}c_{n}\left(z-a\right)^{n}$.
 
 > **定义 13.2.2 (孤立奇点分类)**
 > 
 > $a$ 是 $f$ 的可去奇点若主部系数全为 $0$; 是 $m$-阶极点若 $c_{-m}\ne0$ 且 $n<-m$ 时 $c_{n}=0$; 是本性奇点若主部有无穷多项.
 
-> **定理 13.2.4 (黎曼可去奇点定理)**
+> **定理 13.2.4 (Riemann 可去奇点定理)**
 > 
 > $a$ 是 $f$ 的可去奇点当且仅当 $f$ 在 $a$ 的去心邻域上有界.
 
@@ -26,15 +26,15 @@
 
 > **定义 14.1.1 (留数)**
 > 
-> $f$ 在孤立奇点 $a$ 的留数 $\operatorname{Res}_{a}f$ 等于其洛朗展开中 $\frac{1}{z-a}$ 项的系数 $c_{-1}$.
+> $f$ 在孤立奇点 $a$ 的留数 $\operatorname{Res}_{a}f$ 等于其 Laurent 展开中 $\frac{1}{z-a}$ 项的系数 $c_{-1}$.
 
 > **定理 14.1.3 (留数定理)**
 > 
-> 若 $f$ 在区域 $D$ 上除有限个孤立奇点外全纯, $\gamma$ 是 $D$ 内的若当闭曲线且这些奇点都在 $\gamma$ 内, 则 $\int_{\gamma}f\,dz=2\pi{}i\sum\operatorname{Res}f$.
+> 若 $f$ 在区域 $D$ 上除有限个孤立奇点外全纯, $\gamma$ 是 $D$ 内的 Jordan 闭曲线且这些奇点都在 $\gamma$ 内, 则 $\int_{\gamma}f\,dz=2\pi{}i\sum\operatorname{Res}f$.
 
 > **定义 14.1.4 (无穷远处的留数)**
 > 
-> 取充分大的 $R$, $f$ 在圆环 $A\left(0;R;\infty\right)$ 上的洛朗级数为 $f\left(z\right)=\sum_{n=-\infty}^{+\infty}c_{n}z^{n}$, 则 $f$ 在 $\infty$ 处的留数为 $\operatorname{Res}_{\infty}f=-c_{-1}$, 也即 $\operatorname{Res}_{\infty}f=-\operatorname{Res}_{0}\left(\frac{1}{z^{2}}f\left(\frac{1}{z}\right)\right)$.
+> 取充分大的 $R$, $f$ 在圆环 $A\left(0;R;\infty\right)$ 上的 Laurent 级数为 $f\left(z\right)=\sum_{n=-\infty}^{+\infty}c_{n}z^{n}$, 则 $f$ 在 $\infty$ 处的留数为 $\operatorname{Res}_{\infty}f=-c_{-1}$, 也即 $\operatorname{Res}_{\infty}f=-\operatorname{Res}_{0}\left(\frac{1}{z^{2}}f\left(\frac{1}{z}\right)\right)$.
 
 ## 12.3-4
 
@@ -50,7 +50,7 @@ $$
 
 幂函数 $z\mapsto{}z^{\pi}$ (取全纯分支) 把角域 $\left\{0<\arg{}z<1\right\}$ 映成角域 $\left\{0<\arg{}u<\pi\right\}$, 即上半平面 $\left\{\operatorname{Im}u>0\right\}$.
 
-莫比乌斯变换 $u\mapsto\frac{u-i}{u+i}$ 把上半平面映成开单位圆盘. 故所求映射为
+Möbius 变换 $u\mapsto\frac{u-i}{u+i}$ 把上半平面映成开单位圆盘. 故所求映射为
 
 $$
 F\left(z\right)=\frac{z^{\pi}-i}{z^{\pi}+i},
@@ -62,7 +62,7 @@ $\blacksquare$
 
 ## 13.4-8
 
-令 $D\subset\mathbb{C}$ 是由若当闭曲线 $\gamma_{1}$ 和 $\gamma_{2}$ 围成的区域, 其中 $\gamma_{1}$ 包含于 $\gamma_{2}$ 的内区域, $f$ 是闭区域 $\overline{D}$ 上的全纯函数. 证明:
+令 $D\subset\mathbb{C}$ 是由 Jordan 闭曲线 $\gamma_{1}$ 和 $\gamma_{2}$ 围成的区域, 其中 $\gamma_{1}$ 包含于 $\gamma_{2}$ 的内区域, $f$ 是闭区域 $\overline{D}$ 上的全纯函数. 证明:
 
 $$
 f\left(z\right)=f_{1}\left(z\right)+f_{2}\left(z\right),\quad\forall{}z\in{}D,
@@ -72,7 +72,7 @@ $$
 
 ### 解答 13.4-8
 
-对 $z\in{}D$ (位于 $\gamma_{1}$ 与 $\gamma_{2}$ 之间), 由**定理 8.3.1 (柯西积分公式)** 对环形区域 ($\gamma_{1},\gamma_{2}$ 均取逆时针):
+对 $z\in{}D$ (位于 $\gamma_{1}$ 与 $\gamma_{2}$ 之间), 由**定理 8.3.1 (Cauchy 积分公式)** 对环形区域 ($\gamma_{1},\gamma_{2}$ 均取逆时针):
 
 $$
 f\left(z\right)=\frac{1}{2\pi{}i}\int_{\gamma_{2}}\frac{f\left(\zeta\right)}{\zeta-z}\,d\zeta-\frac{1}{2\pi{}i}\int_{\gamma_{1}}\frac{f\left(\zeta\right)}{\zeta-z}\,d\zeta.
@@ -91,7 +91,7 @@ $\blacksquare$
 
 ## 13.4-18
 
-令 $f$ 是区域 $D$ 上的全纯函数, $\gamma$ 是 $D$ 上的若当闭曲线且 $\gamma$ 的内区域全都包含在 $D$ 中. 证明: 对于 $\gamma$ 内区域中的任意一点 $z$, 都存在 $\gamma$ 上的一点 $w$ 使得
+令 $f$ 是区域 $D$ 上的全纯函数, $\gamma$ 是 $D$ 上的 Jordan 闭曲线且 $\gamma$ 的内区域全都包含在 $D$ 中. 证明: 对于 $\gamma$ 内区域中的任意一点 $z$, 都存在 $\gamma$ 上的一点 $w$ 使得
 
 $$
 \left|\frac{f\left(z\right)-f\left(w\right)}{z-w}\right|\ge\left|f'\left(z\right)\right|.
@@ -129,9 +129,9 @@ $\blacksquare$
 
 ### 解答 13.4-1
 
-由 $\left|f\left(z\right)\right|\le1+\frac{1}{\left|z\right|}$, 当 $z\to0$ 时 $\left|zf\left(z\right)\right|\le\left|z\right|+1\to1$, 故 $zf\left(z\right)$ 在 $0$ 的去心邻域有界. 由**定理 13.2.4 (黎曼可去奇点定理)**, $0$ 是 $zf\left(z\right)$ 的可去奇点, 从而 $f$ 在 $0$ 处至多有一阶极点; 又 $\left|f\left(z\right)\right|\le1+\frac{1}{\left|z\right|}$ 在 $0$ 附近给出 $\left|f\left(z\right)\right|\le\frac{C}{\left|z\right|}$, 结合 $0$ 是 $f$ 的孤立奇点, $f$ 在 $0$ 处为可去奇点, 延拓为整函数.
+由 $\left|f\left(z\right)\right|\le1+\frac{1}{\left|z\right|}$, 当 $z\to0$ 时 $\left|zf\left(z\right)\right|\le\left|z\right|+1\to1$, 故 $zf\left(z\right)$ 在 $0$ 的去心邻域有界. 由**定理 13.2.4 (Riemann 可去奇点定理)**, $0$ 是 $zf\left(z\right)$ 的可去奇点, 从而 $f$ 在 $0$ 处至多有一阶极点; 又 $\left|f\left(z\right)\right|\le1+\frac{1}{\left|z\right|}$ 在 $0$ 附近给出 $\left|f\left(z\right)\right|\le\frac{C}{\left|z\right|}$, 结合 $0$ 是 $f$ 的孤立奇点, $f$ 在 $0$ 处为可去奇点, 延拓为整函数.
 
-于是 $f$ 是整函数且 $\left|f\left(z\right)\right|\le1+\frac{1}{\left|z\right|}\le2$ ($\left|z\right|\ge1$), 即 $f$ 有界. 由刘维尔定理, $f$ 是常值函数.
+于是 $f$ 是整函数且 $\left|f\left(z\right)\right|\le1+\frac{1}{\left|z\right|}\le2$ ($\left|z\right|\ge1$), 即 $f$ 有界. 由 Liouville 定理, $f$ 是常值函数.
 
 $\blacksquare$
 
@@ -171,7 +171,7 @@ $\blacksquare$
 
 (ii) $\frac{1}{1+z^{6}}$: $z\to\infty$ 时 $\to0$. 令 $w=\frac1z$, $\frac{1}{1+z^{6}}=\frac{w^{6}}{w^{6}+1}$ 在 $w=0$ 处有六阶零点, 故 $\infty$ 是 $\frac{1}{1+z^{6}}$ 的可去奇点 (值为 $0$, 六阶零点).
 
-(iii) $z^{7}$: $z\to\infty$ 时 $z^{7}\to\infty$, 洛朗主部为 $z^{7}$, 故由**定义 13.2.2 (孤立奇点分类)**, $\infty$ 是 $z^{7}$ 的七阶极点.
+(iii) $z^{7}$: $z\to\infty$ 时 $z^{7}\to\infty$, Laurent 主部为 $z^{7}$, 故由**定义 13.2.2 (孤立奇点分类)**, $\infty$ 是 $z^{7}$ 的七阶极点.
 
 (iv) $\frac{\cos{}z}{1+z^{2}}$: $z\to\infty$ 时 $\cos{}z$ 振荡不收敛, $\frac{1}{1+z^{2}}\to0$, 故 $\lim_{z\to\infty}\frac{\cos{}z}{1+z^{2}}$ 不存在且无有限/无穷极限, $\infty$ 是本性奇点.
 
@@ -183,9 +183,9 @@ $\blacksquare$
 
 ### 解答 13.4-10
 
-设 $\varphi\in\operatorname{Aut}\left(\Omega\right)$. 因 $G$ 有界, $\varphi$ 在 $\Omega$ 上有界, 由**定理 13.2.4 (黎曼可去奇点定理)**, $\varphi$ 在 $a,b$ 处均为可去奇点, 延拓为 $G$ 上的全纯函数. 又 $\varphi$ 是 $\Omega$ 到自身的双全纯映射, 延拓后 $\varphi$ 把 $G$ 映到 $G$ 且把点集 $\left\{a,b\right\}$ 映到自身, 故 $\varphi\in\operatorname{Aut}\left(G\right)$ 且 $\varphi\left(\left\{a,b\right\}\right)=\left\{a,b\right\}$.
+设 $\varphi\in\operatorname{Aut}\left(\Omega\right)$. 因 $G$ 有界, $\varphi$ 在 $\Omega$ 上有界, 由**定理 13.2.4 (Riemann 可去奇点定理)**, $\varphi$ 在 $a,b$ 处均为可去奇点, 延拓为 $G$ 上的全纯函数. 又 $\varphi$ 是 $\Omega$ 到自身的双全纯映射, 延拓后 $\varphi$ 把 $G$ 映到 $G$ 且把点集 $\left\{a,b\right\}$ 映到自身, 故 $\varphi\in\operatorname{Aut}\left(G\right)$ 且 $\varphi\left(\left\{a,b\right\}\right)=\left\{a,b\right\}$.
 
-$G$ 有界单连通且非 $\mathbb{C}$, 由黎曼映射定理 $G\cong\mathbb{D}$, 故 $\operatorname{Aut}\left(G\right)\cong\operatorname{Aut}\left(\mathbb{D}\right)$. 设 $p,q$ 为 $a,b$ 在 $\mathbb{D}$ 下的像. $\operatorname{Aut}\left(\mathbb{D}\right)$ 中把 $\left\{p,q\right\}$ 映到自身的元素只可能: 逐点固定 $p,q$, 或交换 $p,q$. 固定两个不同内点的 $\operatorname{Aut}\left(\mathbb{D}\right)$ 自同构只有恒等; 而交换 $p,q$ 的对合 (把 $p\mapsto{}q$, $q\mapsto{}p$) 恰存在一个. 故 $\Omega$ 到自身的全纯自同胚恰好有 $2$ 个.
+$G$ 有界单连通且非 $\mathbb{C}$, 由 Riemann 映射定理 $G\cong\mathbb{D}$, 故 $\operatorname{Aut}\left(G\right)\cong\operatorname{Aut}\left(\mathbb{D}\right)$. 设 $p,q$ 为 $a,b$ 在 $\mathbb{D}$ 下的像. $\operatorname{Aut}\left(\mathbb{D}\right)$ 中把 $\left\{p,q\right\}$ 映到自身的元素只可能: 逐点固定 $p,q$, 或交换 $p,q$. 固定两个不同内点的 $\operatorname{Aut}\left(\mathbb{D}\right)$ 自同构只有恒等; 而交换 $p,q$ 的对合 (把 $p\mapsto{}q$, $q\mapsto{}p$) 恰存在一个. 故 $\Omega$ 到自身的全纯自同胚恰好有 $2$ 个.
 
 $\blacksquare$
 
@@ -201,17 +201,17 @@ $$
 \left|f\left(z\right)\right|\le\frac{C}{\left|z-a\right|^{n}},\quad0<\left|z-a\right|\;\text{充分小}.
 $$
 
-于是 $\left(z-a\right)^{n}f\left(z\right)$ 在 $a$ 的去心邻域有界, 由**定理 13.2.4 (黎曼可去奇点定理)**, $0$ 是 $\left(z-a\right)^{n}f$ 的可去奇点, 故 $f$ 在 $a$ 处至多是 $n$-阶极点. 但 $a$ 是 $f$ 的本性奇点, 矛盾. 故对每个 $n\in\mathbb{N}$, $\varepsilon^{n}M\left(\varepsilon\right)$ 无上界, 结合 $\varepsilon^{n}M\left(\varepsilon\right)$ 随 $\varepsilon$ 的单调行为, $\lim_{\varepsilon\to0}\varepsilon^{n}M\left(\varepsilon\right)=+\infty$.
+于是 $\left(z-a\right)^{n}f\left(z\right)$ 在 $a$ 的去心邻域有界, 由**定理 13.2.4 (Riemann 可去奇点定理)**, $0$ 是 $\left(z-a\right)^{n}f$ 的可去奇点, 故 $f$ 在 $a$ 处至多是 $n$-阶极点. 但 $a$ 是 $f$ 的本性奇点, 矛盾. 故对每个 $n\in\mathbb{N}$, $\varepsilon^{n}M\left(\varepsilon\right)$ 无上界, 结合 $\varepsilon^{n}M\left(\varepsilon\right)$ 随 $\varepsilon$ 的单调行为, $\lim_{\varepsilon\to0}\varepsilon^{n}M\left(\varepsilon\right)=+\infty$.
 
 $\blacksquare$
 
 ## 13.4-17
 
-称集合 $\mathcal{E}\subset\mathbb{C}$ 是豪斯多夫长度零的, 如果对任意 $\varepsilon>0$ 都存在它的由可数多个开圆盘组成的开覆盖, 且这些圆盘半径之和不超过 $\varepsilon$. 令 $G\subset\mathbb{C}$ 是区域, $\mathcal{E}\subset{}G$ 是豪斯多夫长度零的紧子集, $f$ 是开集 $G\setminus\mathcal{E}$ 上的全纯函数. 假设存在 $M>0$ 使得 $\left|f\left(z\right)\right|\le{}M$, $\forall{}z\in{}G\setminus\mathcal{E}$. 证明: 存在 $G$ 上的全纯函数 $g$ 使得 $g\left(z\right)=f\left(z\right)$, $\forall{}z\in{}G\setminus\mathcal{E}$.
+称集合 $\mathcal{E}\subset\mathbb{C}$ 是 Hausdorff 长度零的, 如果对任意 $\varepsilon>0$ 都存在它的由可数多个开圆盘组成的开覆盖, 且这些圆盘半径之和不超过 $\varepsilon$. 令 $G\subset\mathbb{C}$ 是区域, $\mathcal{E}\subset{}G$ 是 Hausdorff 长度零的紧子集, $f$ 是开集 $G\setminus\mathcal{E}$ 上的全纯函数. 假设存在 $M>0$ 使得 $\left|f\left(z\right)\right|\le{}M$, $\forall{}z\in{}G\setminus\mathcal{E}$. 证明: 存在 $G$ 上的全纯函数 $g$ 使得 $g\left(z\right)=f\left(z\right)$, $\forall{}z\in{}G\setminus\mathcal{E}$.
 
 ### 解答 13.4-17
 
-豪斯多夫长度零的紧集 $\mathcal{E}$ 有二维勒贝格测度为零. 任取 $z_{0}\in\mathcal{E}$, 取 $r>0$ 使 $\overline{B\left(z_{0},r\right)}\subset{}G$. 因 $\mathcal{E}$ 面积为零, 可取圆周 $\left|w-z_{0}\right|=r$ 与 $\mathcal{E}$ 不相交 (否则用半径总长可任意小的开圆盘覆盖 $\mathcal{E}$, 面积亦任意小). 对 $z\in{}B\left(z_{0},r\right)\setminus\mathcal{E}$, 由**定理 8.3.1 (柯西积分公式)**
+Hausdorff 长度零的紧集 $\mathcal{E}$ 有二维 Lebesgue 测度为零. 任取 $z_{0}\in\mathcal{E}$, 取 $r>0$ 使 $\overline{B\left(z_{0},r\right)}\subset{}G$. 因 $\mathcal{E}$ 面积为零, 可取圆周 $\left|w-z_{0}\right|=r$ 与 $\mathcal{E}$ 不相交 (否则用半径总长可任意小的开圆盘覆盖 $\mathcal{E}$, 面积亦任意小). 对 $z\in{}B\left(z_{0},r\right)\setminus\mathcal{E}$, 由**定理 8.3.1 (Cauchy 积分公式)**
 
 $$
 f\left(z\right)=\frac{1}{2\pi{}i}\oint_{\left|w-z_{0}\right|=r}\frac{f\left(w\right)}{w-z}\,dw.

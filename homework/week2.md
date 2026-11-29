@@ -6,7 +6,7 @@
 
 > **定义 2.2.7 (单连通与多连通性)**
 > 
-> 设 $D$ 是复平面 $\mathbb{C}$ 上的区域, 称 $D$ 为单连通的, 如果 $D$ 内任意若当闭曲线的内区域都包含在 $D$ 内; 否则称它是多连通的.
+> 设 $D$ 是复平面 $\mathbb{C}$ 上的区域, 称 $D$ 为单连通的, 如果 $D$ 内任意 Jordan 闭曲线的内区域都包含在 $D$ 内; 否则称它是多连通的.
 
 > **定理 3.1.2 (线性函数的形式)**
 > 
@@ -20,9 +20,9 @@
 > 
 > 形式导数算符为 $\frac{\partial{}f}{\partial{}z}=\frac{1}{2}\left(\frac{\partial{}f}{\partial{}x}-i\frac{\partial{}f}{\partial{}y}\right),\quad\frac{\partial{}f}{\partial\overline{z}}=\frac{1}{2}\left(\frac{\partial{}f}{\partial{}x}+i\frac{\partial{}f}{\partial{}y}\right)$, 且有 $df\left(z\right)=\frac{\partial{}f}{\partial{}z}\,dz+\frac{\partial{}f}{\partial\overline{z}}\,d\overline{z}$.
 
-> **定理 3.2.4 (柯西-黎曼方程)**
+> **定理 3.2.4 (Cauchy-Riemann 方程)**
 > 
-> $f$ 在 $z$ 处 $\mathbb{C}$-可微当且仅当 $f$ 在 $z$ 处 $\mathbb{R}$-可微且 $\frac{\partial{}f}{\partial\overline{z}}=0$; 这也等价于 $u,v$ 满足柯西-黎曼方程: $\frac{\partial{}u}{\partial{}x}=\frac{\partial{}v}{\partial{}y},\quad\frac{\partial{}u}{\partial{}y}=-\frac{\partial{}v}{\partial{}x}$.
+> $f$ 在 $z$ 处 $\mathbb{C}$-可微当且仅当 $f$ 在 $z$ 处 $\mathbb{R}$-可微且 $\frac{\partial{}f}{\partial\overline{z}}=0$; 这也等价于 $u,v$ 满足 Cauchy-Riemann 方程: $\frac{\partial{}u}{\partial{}x}=\frac{\partial{}v}{\partial{}y},\quad\frac{\partial{}u}{\partial{}y}=-\frac{\partial{}v}{\partial{}x}$.
 
 > **定理 3.3.3**
 > 
@@ -36,13 +36,13 @@
 > 
 > $f$ 在 $z$ 处共形当且仅当 $f$ 在 $z$ 处 $\mathbb{C}$-可微且 $f'\left(z\right)\ne0$.
 
-> **定义 4.2.1 (莫比乌斯变换)**
+> **定义 4.2.1 (Möbius 变换)**
 > 
-> 形如 $f\left(z\right)=\frac{az+b}{cz+d}$ (其中 $a,b,c,d\in\mathbb{C}$ 且 $ad-bc\ne0$) 的函数称为莫比乌斯变换 (或分式线性变换), 它是扩充复平面到自身的双射, 逆变换也是莫比乌斯变换.
+> 形如 $f\left(z\right)=\frac{az+b}{cz+d}$ (其中 $a,b,c,d\in\mathbb{C}$ 且 $ad-bc\ne0$) 的函数称为 Möbius 变换 (或分式线性变换), 它是扩充复平面到自身的双射, 逆变换也是 Möbius 变换.
 
 > **定理 4.3.4 (保圆性)**
 > 
-> 莫比乌斯变换把扩充复平面上的广义圆 (圆或直线) 映成广义圆, 并保持切角.
+> Möbius 变换把扩充复平面上的广义圆 (圆或直线) 映成广义圆, 并保持切角.
 
 > **定义 4.4.1 (单叶)**
 > 
@@ -106,7 +106,7 @@ $\blacksquare$
 
 ## 3.4-5
 
-考虑函数 $f=u+iv$. 证明: 在极坐标 $\left(r,\phi\right)$ 表示下, 柯西-黎曼方程的形式为
+考虑函数 $f=u+iv$. 证明: 在极坐标 $\left(r,\phi\right)$ 表示下, Cauchy-Riemann 方程的形式为
 
 $$
 \frac{\partial{}u}{\partial{}r}=\frac{1}{r}\frac{\partial{}v}{\partial\phi},\quad
@@ -128,7 +128,7 @@ $$
 \frac{\partial{}u}{\partial\phi}=-\frac{\partial{}u}{\partial{}x}r\sin\phi+\frac{\partial{}u}{\partial{}y}r\cos\phi,
 $$
 
-$v$ 同理. 由柯西-黎曼方程 (**定理 3.2.4 (柯西-黎曼方程)**) $\frac{\partial{}u}{\partial{}x}=\frac{\partial{}v}{\partial{}y}$, $\frac{\partial{}u}{\partial{}y}=-\frac{\partial{}v}{\partial{}x}$, 得
+$v$ 同理. 由 Cauchy-Riemann 方程 (**定理 3.2.4 (Cauchy-Riemann 方程)**) $\frac{\partial{}u}{\partial{}x}=\frac{\partial{}v}{\partial{}y}$, $\frac{\partial{}u}{\partial{}y}=-\frac{\partial{}v}{\partial{}x}$, 得
 
 $$
 \frac{\partial{}u}{\partial{}r}=\frac{\partial{}v}{\partial{}y}\cos\phi-\frac{\partial{}v}{\partial{}x}\sin\phi=\frac{1}{r}\left(-\frac{\partial{}v}{\partial{}x}r\sin\phi+\frac{\partial{}v}{\partial{}y}r\cos\phi\right)=\frac{1}{r}\frac{\partial{}v}{\partial\phi}.
@@ -140,7 +140,7 @@ $$
 \frac{\partial{}v}{\partial{}r}=\frac{\partial{}v}{\partial{}x}\cos\phi+\frac{\partial{}v}{\partial{}y}\sin\phi=-\frac{\partial{}u}{\partial{}y}\cos\phi+\frac{\partial{}u}{\partial{}x}\sin\phi=-\frac{1}{r}\left(-\frac{\partial{}u}{\partial{}x}r\sin\phi+\frac{\partial{}u}{\partial{}y}r\cos\phi\right)=-\frac{1}{r}\frac{\partial{}u}{\partial\phi}.
 $$
 
-极坐标下的柯西-黎曼方程得证.
+极坐标下的 Cauchy-Riemann 方程得证.
 
 第二问: 由**定理 3.3.3**, $f'\left(z_{0}\right)=\frac{\partial{}f}{\partial{}z}\left(z_{0}\right)$. 在全纯点处 $\frac{\partial{}f}{\partial\overline{z}}=0$, 故由 $\frac{\partial{}z}{\partial{}r}=e^{i\phi}$ 及链式法则, $\frac{\partial{}f}{\partial{}r}\left(z_{0}\right)=\frac{\partial{}f}{\partial{}z}\left(z_{0}\right)e^{i\phi_{0}}$, 即
 
@@ -164,7 +164,7 @@ $$
 \frac{\partial{}f}{\partial\overline{z}}\left(z\right)=bz+2c\overline{z}.
 $$
 
-由**定理 3.2.4 (柯西-黎曼方程)**, $f$ 在 $z$ 处 $\mathbb{C}$-可微当且仅当 $\frac{\partial{}f}{\partial\overline{z}}\left(z\right)=0$, 即 $bz+2c\overline{z}=0$; 再由**定理 3.3.3**, $\mathbb{C}$-可微与可导等价. 故 $f$ 在 $z$ 处可导当且仅当 $bz+2c\overline{z}=0$.
+由**定理 3.2.4 (Cauchy-Riemann 方程)**, $f$ 在 $z$ 处 $\mathbb{C}$-可微当且仅当 $\frac{\partial{}f}{\partial\overline{z}}\left(z\right)=0$, 即 $bz+2c\overline{z}=0$; 再由**定理 3.3.3**, $\mathbb{C}$-可微与可导等价. 故 $f$ 在 $z$ 处可导当且仅当 $bz+2c\overline{z}=0$.
 
 $\blacksquare$
 
@@ -174,7 +174,7 @@ $\blacksquare$
 
 ### 解答 3.4-9
 
-按**定义 4.2.1 (莫比乌斯变换)**, 设 $f=u+iv$, $u\left(x,y\right)=e^{x}\left(x\cos{}y-y\sin{}y\right)$. 由 $f$ 全纯, $u,v$ 满足柯西-黎曼方程 (**定理 3.2.4 (柯西-黎曼方程)**): $v_{y}=u_{x}$, $v_{x}=-u_{y}$. 计算
+按**定义 4.2.1 (Möbius 变换)**, 设 $f=u+iv$, $u\left(x,y\right)=e^{x}\left(x\cos{}y-y\sin{}y\right)$. 由 $f$ 全纯, $u,v$ 满足 Cauchy-Riemann 方程 (**定理 3.2.4 (Cauchy-Riemann 方程)**): $v_{y}=u_{x}$, $v_{x}=-u_{y}$. 计算
 
 $$
 u_{x}=e^{x}\left(x\cos{}y-y\sin{}y\right)+e^{x}\cos{}y=e^{x}\left(\cos{}y+x\cos{}y-y\sin{}y\right),
@@ -214,7 +214,7 @@ $\blacksquare$
 
 ## 4.5-1
 
-证明: 任意一个莫比乌斯变换 $\lambda$ 在扩充复平面上至少有一个不动点, 即至少存在一个 $z_{0}\in\widehat{\mathbb{C}}$ 使得 $\lambda\left(z_{0}\right)=z_{0}$; 若它有三个不动点, 那么它只能是恒同映射.
+证明: 任意一个 Möbius 变换 $\lambda$ 在扩充复平面上至少有一个不动点, 即至少存在一个 $z_{0}\in\widehat{\mathbb{C}}$ 使得 $\lambda\left(z_{0}\right)=z_{0}$; 若它有三个不动点, 那么它只能是恒同映射.
 
 ### 解答 4.5-1
 
@@ -230,7 +230,7 @@ $$
 
 若 $c=0$, 则 $ad\ne0$, $\lambda$ 是整线性变换 $\lambda\left(z\right)=\alpha{}z+\beta$ ($\alpha=\frac{a}{d}\ne0$, $\beta=\frac{b}{d}$), 且 $\lambda\left(\infty\right)=\infty$, 故 $\infty$ 是不动点. 若 $\alpha\ne1$, 还有有限不动点 $z=\frac{\beta}{1-\alpha}$; 若 $\alpha=1$, 则 $\lambda\left(z\right)=z+\beta$ 为平移 ($\beta\ne0$ 时仅 $\infty$ 为不动点; $\beta=0$ 时即恒同映射).
 
-综上, 任意莫比乌斯变换在扩充复平面上至少有一个不动点.
+综上, 任意 Möbius 变换在扩充复平面上至少有一个不动点.
 
 若 $\lambda$ 有三个不动点: 若 $c\ne0$, 有限不动点至多两个 (二次方程 (1) 至多两个解, 除非恒为零, 但 $c\ne0$), 而 $\infty$ 又不是不动点, 矛盾. 故 $c=0$, $\lambda\left(z\right)=\alpha{}z+\beta$. 此时有限不动点至多一个 ($\alpha\ne1$) 或无 ($\alpha=1,\beta\ne0$), 要凑齐三个不动点只能是 $\alpha=1$, $\beta=0$, 即 $\lambda$ 为恒同映射.
 
@@ -238,13 +238,13 @@ $\blacksquare$
 
 ## 4.5-3
 
-描述半平面 $\left\{z\in\mathbb{C}:\operatorname{Re}z<1\right\}$ 在下述莫比乌斯变换下的像:
+描述半平面 $\left\{z\in\mathbb{C}:\operatorname{Re}z<1\right\}$ 在下述 Möbius 变换下的像:
 
 (i) $z\mapsto\left(1+i\right)z+1$; (ii) $z\mapsto\frac{z}{z-2}$; (iii) $z\mapsto\frac{4z}{z+1}$.
 
 ### 解答 4.5-3
 
-边界 $\operatorname{Re}z=1$ (直线 $x=1$) 由**定理 4.3.4 (保圆性)** 被莫比乌斯变换映成广义圆, 半平面映成的区域以该广义圆为边界; 用一点确定所在侧.
+边界 $\operatorname{Re}z=1$ (直线 $x=1$) 由**定理 4.3.4 (保圆性)** 被 Möbius 变换映成广义圆, 半平面映成的区域以该广义圆为边界; 用一点确定所在侧.
 
 (i) 对 $\lambda\left(z\right)=\left(1+i\right)z+1$, 取边界点 $z=1+iy$: $\lambda\left(1+iy\right)=\left(1+i\right)\left(1+iy\right)+1=\left(2-y\right)+i\left(1+y\right)$. 令 $u=2-y$, $v=1+y$, 消去 $y$ 得 $u+v=3$, 故边界映成直线 $u+v=3$. 取内点 $z=0\in\left\{\operatorname{Re}z<1\right\}$, $\lambda\left(0\right)=1$, $1+0=1<3$. 故像集为
 
@@ -288,7 +288,7 @@ $\blacksquare$
 
 ## 4.5-14
 
-考虑莫比乌斯变换 $w\left(z\right)=\frac{az+b}{cz+d}$ 和矩阵 $M=\begin{bmatrix}a&b\\c&d\end{bmatrix}$. 证明: 向量 $\binom{z_{1}}{z_{2}}\in\mathbb{C}^{2}$ 是 $M$ 的特征向量当且仅当 $\zeta=\frac{z_{1}}{z_{2}}$ 是 $w$ 的不动点, 其中若 $z_{2}=0$, 则 $\zeta=\infty$.
+考虑 Möbius 变换 $w\left(z\right)=\frac{az+b}{cz+d}$ 和矩阵 $M=\begin{bmatrix}a&b\\c&d\end{bmatrix}$. 证明: 向量 $\binom{z_{1}}{z_{2}}\in\mathbb{C}^{2}$ 是 $M$ 的特征向量当且仅当 $\zeta=\frac{z_{1}}{z_{2}}$ 是 $w$ 的不动点, 其中若 $z_{2}=0$, 则 $\zeta=\infty$.
 
 ### 解答 4.5-14
 

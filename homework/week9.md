@@ -1,22 +1,22 @@
 # week9
 
-> **定理 8.3.1 (柯西积分公式)**
+> **定理 8.3.1 (Cauchy 积分公式)**
 > 
-> 若 $f$ 在含若当闭曲线 $\gamma$ 及其内区域的区域上全纯, $z$ 在 $\gamma$ 的内区域, 则 $f\left(z\right)=\frac{1}{2\pi{}i}\oint_{\gamma}\frac{f\left(\zeta\right)}{\zeta-z}\,d\zeta$.
+> 若 $f$ 在含 Jordan 闭曲线 $\gamma$ 及其内区域的区域上全纯, $z$ 在 $\gamma$ 的内区域, 则 $f\left(z\right)=\frac{1}{2\pi{}i}\oint_{\gamma}\frac{f\left(\zeta\right)}{\zeta-z}\,d\zeta$.
 
 > **定理 10.1.1 (最大模原理)**
 > 
 > 若区域 $D$ 上的全纯函数 $f$ 的模 $\left|f\right|$ 在 $z_{0}\in{}D$ 处有局部极大值, 则 $f$ 在 $D$ 上为常值.
 
-> **定义 13.1.3 (洛朗级数)**
+> **定义 13.1.3 (Laurent 级数)**
 > 
-> $f$ 在圆环 $A\left(a;r;R\right)$ 上的洛朗级数为 $\sum_{n=-\infty}^{+\infty}c_{n}\left(z-a\right)^{n}$, 其中正则部 $\sum_{n\ge0}c_{n}\left(z-a\right)^{n}$, 主部 $\sum_{n<0}c_{n}\left(z-a\right)^{n}$.
+> $f$ 在圆环 $A\left(a;r;R\right)$ 上的 Laurent 级数为 $\sum_{n=-\infty}^{+\infty}c_{n}\left(z-a\right)^{n}$, 其中正则部 $\sum_{n\ge0}c_{n}\left(z-a\right)^{n}$, 主部 $\sum_{n<0}c_{n}\left(z-a\right)^{n}$.
 
 > **定义 13.2.2 (孤立奇点分类)**
 > 
 > $a$ 是 $f$ 的可去奇点若主部系数全为 $0$; 是 $m$-阶极点若 $c_{-m}\ne0$ 且 $n<-m$ 时 $c_{n}=0$; 是本性奇点若主部有无穷多项.
 
-> **定理 13.2.4 (黎曼可去奇点定理)**
+> **定理 13.2.4 (Riemann 可去奇点定理)**
 > 
 > $a$ 是 $f$ 的可去奇点当且仅当 $f$ 在 $a$ 的去心邻域上有界.
 
@@ -26,15 +26,15 @@
 
 > **定义 14.1.1 (留数)**
 > 
-> $f$ 在孤立奇点 $a$ 的留数 $\operatorname{Res}_{a}f$ 等于其洛朗展开中 $\frac{1}{z-a}$ 项的系数 $c_{-1}$.
+> $f$ 在孤立奇点 $a$ 的留数 $\operatorname{Res}_{a}f$ 等于其 Laurent 展开中 $\frac{1}{z-a}$ 项的系数 $c_{-1}$.
 
 > **定理 14.1.3 (留数定理)**
 > 
-> 若 $f$ 在区域 $D$ 上除有限个孤立奇点外全纯, $\gamma$ 是 $D$ 内的若当闭曲线且这些奇点都在 $\gamma$ 内, 则 $\int_{\gamma}f\,dz=2\pi{}i\sum\operatorname{Res}f$.
+> 若 $f$ 在区域 $D$ 上除有限个孤立奇点外全纯, $\gamma$ 是 $D$ 内的 Jordan 闭曲线且这些奇点都在 $\gamma$ 内, 则 $\int_{\gamma}f\,dz=2\pi{}i\sum\operatorname{Res}f$.
 
 > **定义 14.1.4 (无穷远处的留数)**
 > 
-> 取充分大的 $R$, $f$ 在圆环 $A\left(0;R;\infty\right)$ 上的洛朗级数为 $f\left(z\right)=\sum_{n=-\infty}^{+\infty}c_{n}z^{n}$, 则 $f$ 在 $\infty$ 处的留数为 $\operatorname{Res}_{\infty}f=-c_{-1}$, 也即 $\operatorname{Res}_{\infty}f=-\operatorname{Res}_{0}\left(\frac{1}{z^{2}}f\left(\frac{1}{z}\right)\right)$.
+> 取充分大的 $R$, $f$ 在圆环 $A\left(0;R;\infty\right)$ 上的 Laurent 级数为 $f\left(z\right)=\sum_{n=-\infty}^{+\infty}c_{n}z^{n}$, 则 $f$ 在 $\infty$ 处的留数为 $\operatorname{Res}_{\infty}f=-c_{-1}$, 也即 $\operatorname{Res}_{\infty}f=-\operatorname{Res}_{0}\left(\frac{1}{z^{2}}f\left(\frac{1}{z}\right)\right)$.
 
 ## 14.3-1
 
@@ -52,7 +52,7 @@ $$
 
 和为 $-\frac13+\frac12+\frac56=1$. 由**定理 14.1.3 (留数定理)**, $\int_{\partial{}B\left(0,4\right)}=2\pi{}i\cdot1=2\pi{}i$.
 
-(ii) 由**定义 13.1.3 (洛朗级数)**, $\sin\frac1z=\sum_{n=0}^{+\infty}\frac{\left(-1\right)^{n}}{\left(2n+1\right)!}\frac{1}{z^{2n+1}}$, 故 $z^{2}\sin\frac1z=\sum_{n=0}^{+\infty}\frac{\left(-1\right)^{n}}{\left(2n+1\right)!}z^{1-2n}$. 其中 $z^{-1}$ 项的系数 (留数) 来自 $1-2n=-1$, 即 $n=1$: $\operatorname{Res}_{0}z^{2}\sin\frac1z=\frac{\left(-1\right)^{1}}{3!}=-\frac16$. 故 $\int_{\partial{}B\left(0,\pi\right)}z^{2}\sin\frac1z\,dz=2\pi{}i\cdot\left(-\frac16\right)=-\frac{\pi{}i}{3}$.
+(ii) 由**定义 13.1.3 (Laurent 级数)**, $\sin\frac1z=\sum_{n=0}^{+\infty}\frac{\left(-1\right)^{n}}{\left(2n+1\right)!}\frac{1}{z^{2n+1}}$, 故 $z^{2}\sin\frac1z=\sum_{n=0}^{+\infty}\frac{\left(-1\right)^{n}}{\left(2n+1\right)!}z^{1-2n}$. 其中 $z^{-1}$ 项的系数 (留数) 来自 $1-2n=-1$, 即 $n=1$: $\operatorname{Res}_{0}z^{2}\sin\frac1z=\frac{\left(-1\right)^{1}}{3!}=-\frac16$. 故 $\int_{\partial{}B\left(0,\pi\right)}z^{2}\sin\frac1z\,dz=2\pi{}i\cdot\left(-\frac16\right)=-\frac{\pi{}i}{3}$.
 
 (iv) 令 $z=e^{ix}$, 则 $\sin{}x=\frac{z-z^{-1}}{2i}$, $dz=iz\,dx$, 且 $\left|z\right|=1$ 逆时针. $4\sin^{2}x+1=4\cdot\left(-\frac{\left(z-z^{-1}\right)^{2}}{4}\right)+1=3-z^{2}-z^{-2}$, 于是
 
@@ -76,7 +76,7 @@ $\blacksquare$
 
 ## 14.3-2
 
-令 $\gamma\subset\mathbb{C}$ 是一条若当闭曲线, $f$ 是 $\mathbb{C}\setminus\left\{a_{1},\ldots,a_{n}\right\}$ 上的全纯函数, 其中 $a_{1},\ldots,a_{n}$ 为 $\gamma$ 内区域的内点. 证明: $\frac{1}{2\pi{}i}\int_{\gamma}f\left(z\right)\,dz=\operatorname{Res}_{0}\left(\frac{1}{z^{2}}f\left(\frac{1}{z}\right)\right)$.
+令 $\gamma\subset\mathbb{C}$ 是一条 Jordan 闭曲线, $f$ 是 $\mathbb{C}\setminus\left\{a_{1},\ldots,a_{n}\right\}$ 上的全纯函数, 其中 $a_{1},\ldots,a_{n}$ 为 $\gamma$ 内区域的内点. 证明: $\frac{1}{2\pi{}i}\int_{\gamma}f\left(z\right)\,dz=\operatorname{Res}_{0}\left(\frac{1}{z^{2}}f\left(\frac{1}{z}\right)\right)$.
 
 ### 解答 14.3-2
 
@@ -150,11 +150,11 @@ $\blacksquare$
 
 ## 14.3-11
 
-令 $f$ 是 $\mathbb{C}$ 上的全纯函数, $R>0$, $a,b\in\mathbb{C}$ 且 $\left|a\right|,\left|b\right|<{}R$. (i) 计算积分 $\int_{\gamma}\frac{f\left(z\right)}{\left(z-a\right)\left(z-b\right)}\,dz$, 其中 $\gamma\left(t\right)=Re^{it}$, $t\in\left[0,2\pi\right]$; (ii) 利用 (i) 中的积分证明刘维尔定理: $\mathbb{C}$ 上的有界全纯函数都是常值的.
+令 $f$ 是 $\mathbb{C}$ 上的全纯函数, $R>0$, $a,b\in\mathbb{C}$ 且 $\left|a\right|,\left|b\right|<{}R$. (i) 计算积分 $\int_{\gamma}\frac{f\left(z\right)}{\left(z-a\right)\left(z-b\right)}\,dz$, 其中 $\gamma\left(t\right)=Re^{it}$, $t\in\left[0,2\pi\right]$; (ii) 利用 (i) 中的积分证明 Liouville 定理: $\mathbb{C}$ 上的有界全纯函数都是常值的.
 
 ### 解答 14.3-11
 
-(i) 部分分式 $\frac{1}{\left(z-a\right)\left(z-b\right)}=\frac{1}{a-b}\left(\frac{1}{z-a}-\frac{1}{z-b}\right)$. $a,b$ 都在圆 $\left|z\right|=R$ 内, 由柯西积分公式,
+(i) 部分分式 $\frac{1}{\left(z-a\right)\left(z-b\right)}=\frac{1}{a-b}\left(\frac{1}{z-a}-\frac{1}{z-b}\right)$. $a,b$ 都在圆 $\left|z\right|=R$ 内, 由 Cauchy 积分公式,
 
 $$
 \int_{\gamma}\frac{f\left(z\right)}{\left(z-a\right)\left(z-b\right)}\,dz=\frac{1}{a-b}\left(\int_{\gamma}\frac{f\left(z\right)}{z-a}dz-\int_{\gamma}\frac{f\left(z\right)}{z-b}dz\right)=\frac{2\pi{}i}{a-b}\left(f\left(a\right)-f\left(b\right)\right).
@@ -222,7 +222,7 @@ $$
 F\left(z\right):=\frac{1}{\sin^{2}z}-\sum_{n=-\infty}^{+\infty}\frac{1}{\left(z-n\pi\right)^{2}}.
 $$
 
-级数在 $\mathbb{C}$ 的紧集上局部一致收敛 (除极点的去心邻域), 且与 $\frac{1}{\sin^{2}z}$ 在各 $n\pi$ 处的主部相同, 故 $F$ 在 $\mathbb{C}$ 上全纯 (每个极点都被抵消), 是**定义 15.1.1 (整函数与亚纯函数)**中的整函数. 又 $\sin^{2}\left(z+\pi\right)=\sin^{2}z$ 且 $\sum_{n}\frac{1}{\left(z+\pi-n\pi\right)^{2}}=\sum_{n}\frac{1}{\left(z-n\pi\right)^{2}}$, 故 $F\left(z+\pi\right)=F\left(z\right)$, $F$ 以 $\pi$ 为周期. 在基本带 $\left|\operatorname{Re}z\right|\le\frac\pi2$ 上, 当 $\left|\operatorname{Im}z\right|\to+\infty$ 时 $\frac{1}{\sin^{2}z}\to0$ 且级数 $\to0$, 故 $F$ 在带内有界, 由周期性 $F$ 在 $\mathbb{C}$ 有界. 由刘维尔定理 $F$ 为常数; 又 $F\to0$ 于 $\operatorname{Im}z\to+\infty$, 故 $F\equiv0$, 即所证.
+级数在 $\mathbb{C}$ 的紧集上局部一致收敛 (除极点的去心邻域), 且与 $\frac{1}{\sin^{2}z}$ 在各 $n\pi$ 处的主部相同, 故 $F$ 在 $\mathbb{C}$ 上全纯 (每个极点都被抵消), 是**定义 15.1.1 (整函数与亚纯函数)**中的整函数. 又 $\sin^{2}\left(z+\pi\right)=\sin^{2}z$ 且 $\sum_{n}\frac{1}{\left(z+\pi-n\pi\right)^{2}}=\sum_{n}\frac{1}{\left(z-n\pi\right)^{2}}$, 故 $F\left(z+\pi\right)=F\left(z\right)$, $F$ 以 $\pi$ 为周期. 在基本带 $\left|\operatorname{Re}z\right|\le\frac\pi2$ 上, 当 $\left|\operatorname{Im}z\right|\to+\infty$ 时 $\frac{1}{\sin^{2}z}\to0$ 且级数 $\to0$, 故 $F$ 在带内有界, 由周期性 $F$ 在 $\mathbb{C}$ 有界. 由 Liouville 定理 $F$ 为常数; 又 $F\to0$ 于 $\operatorname{Im}z\to+\infty$, 故 $F\equiv0$, 即所证.
 
 $\blacksquare$
 
@@ -273,7 +273,7 @@ $\blacksquare$
 
 ## 15.4-13
 
-假设区域 $D\subset\mathbb{C}$ 的边界为分段光滑的若当闭道路 $\Gamma$, $g$ 为 $\overline{D}=D\cup\Gamma$ 上的全纯函数, $f$ 是 $D$ 上的亚纯函数且在 $D$ 上只有有限多的零点和极点. 证明: $\frac{1}{2\pi{}i}\int_{\Gamma}g\left(z\right)\frac{f'\left(z\right)}{f\left(z\right)}\,dz=\sum_{j=1}^{n}r_{j}g\left(a_{j}\right)-\sum_{k=1}^{m}s_{k}g\left(p_{k}\right)$, 其中 $a_{j}$ 是 $f$ 的 $r_{j}$ 阶零点, $j=1,\ldots,n$, $p_{k}$ 是 $f$ 的 $s_{k}$ 阶极点, $k=1,\ldots,n$.
+假设区域 $D\subset\mathbb{C}$ 的边界为分段光滑的 Jordan 闭道路 $\Gamma$, $g$ 为 $\overline{D}=D\cup\Gamma$ 上的全纯函数, $f$ 是 $D$ 上的亚纯函数且在 $D$ 上只有有限多的零点和极点. 证明: $\frac{1}{2\pi{}i}\int_{\Gamma}g\left(z\right)\frac{f'\left(z\right)}{f\left(z\right)}\,dz=\sum_{j=1}^{n}r_{j}g\left(a_{j}\right)-\sum_{k=1}^{m}s_{k}g\left(p_{k}\right)$, 其中 $a_{j}$ 是 $f$ 的 $r_{j}$ 阶零点, $j=1,\ldots,n$, $p_{k}$ 是 $f$ 的 $s_{k}$ 阶极点, $k=1,\ldots,n$.
 
 ### 解答 15.4-13
 

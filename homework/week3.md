@@ -1,6 +1,6 @@
 # week3
 
-> **定义 4.2.1 (莫比乌斯变换)**
+> **定义 4.2.1 (Möbius 变换)**
 > 
 > 形如
 
@@ -22,11 +22,11 @@
 
 > **定义 7.2.1 (原函数)**
 > 
-> 区域 $D$ 上的全纯函数 $F$ 称为 $f$ 的原函数, 若 $F'=f$ 于 $D$; $f$ 有原函数当且仅当 $f$ 沿 $D$ 内任意闭道路的积分为零. ## 4.5-16 令 $f=u\left(z\right)+iv\left(z\right)$ 在 $z_{0}\in\mathbb{C}$ 处为全纯的, 且 $f'\left(z_{0}\right)\ne0$. 证明: 函数 $u$ 和 $v$ 的水平集 (取值为某给定常数的点所组成的集合) 在 $z_{0}$ 处的夹角为 $\frac{\pi}{2}$. $u,v$ 的水平集在 $z_{0}$ 处的切线分别垂直于梯度 $\nabla{}u=\left(u_{x},u_{y}\right)$ 与 $\nabla{}v=\left(v_{x},v_{y}\right)$. 由 $f$ 在 $z_{0}$ 处全纯, $u,v$ 满足柯西-黎曼方程 $u_{x}=v_{y}$, $u_{y}=-v_{x}$, 于是 $$\nabla{}u\cdot\nabla{}v=u_{x}v_{x}+u_{y}v_{y}=u_{x}\left(-u_{y}\right)+u_{y}u_{x}=0.$$ 故 $\nabla{}u\perp\nabla{}v$, 两梯度正交, 因而两水平集的切线也正交, 夹角为 $\frac{\pi}{2}$. 又因 $f'\left(z_{0}\right)\ne0$, 由 $f'\left(z_{0}\right)=u_{x}\left(z_{0}\right)+iv_{x}\left(z_{0}\right)$ 知 $\nabla{}u,\nabla{}v$ 在 $z_{0}$ 处均非零, 故两水平集在 $z_{0}$ 处都有定义良好的切线. $\blacksquare$
+> 区域 $D$ 上的全纯函数 $F$ 称为 $f$ 的原函数, 若 $F'=f$ 于 $D$; $f$ 有原函数当且仅当 $f$ 沿 $D$ 内任意闭道路的积分为零. ## 4.5-16 令 $f=u\left(z\right)+iv\left(z\right)$ 在 $z_{0}\in\mathbb{C}$ 处为全纯的, 且 $f'\left(z_{0}\right)\ne0$. 证明: 函数 $u$ 和 $v$ 的水平集 (取值为某给定常数的点所组成的集合) 在 $z_{0}$ 处的夹角为 $\frac{\pi}{2}$. $u,v$ 的水平集在 $z_{0}$ 处的切线分别垂直于梯度 $\nabla{}u=\left(u_{x},u_{y}\right)$ 与 $\nabla{}v=\left(v_{x},v_{y}\right)$. 由 $f$ 在 $z_{0}$ 处全纯, $u,v$ 满足 Cauchy-Riemann 方程 $u_{x}=v_{y}$, $u_{y}=-v_{x}$, 于是 $$\nabla{}u\cdot\nabla{}v=u_{x}v_{x}+u_{y}v_{y}=u_{x}\left(-u_{y}\right)+u_{y}u_{x}=0.$$ 故 $\nabla{}u\perp\nabla{}v$, 两梯度正交, 因而两水平集的切线也正交, 夹角为 $\frac{\pi}{2}$. 又因 $f'\left(z_{0}\right)\ne0$, 由 $f'\left(z_{0}\right)=u_{x}\left(z_{0}\right)+iv_{x}\left(z_{0}\right)$ 知 $\nabla{}u,\nabla{}v$ 在 $z_{0}$ 处均非零, 故两水平集在 $z_{0}$ 处都有定义良好的切线. $\blacksquare$
 
 ## 5.5-1
 
-令 $P\left(z\right)$ 为多项式 (次数不小于 $1$). 证明: 它的导数 $P'\left(z\right)$ 的所有根都包含在 $P\left(z\right)$ 的根的凸包 (即包含 $P\left(z\right)$ 的所有根的最小的凸多边形) 内. (高斯-卢卡斯定理)
+令 $P\left(z\right)$ 为多项式 (次数不小于 $1$). 证明: 它的导数 $P'\left(z\right)$ 的所有根都包含在 $P\left(z\right)$ 的根的凸包 (即包含 $P\left(z\right)$ 的所有根的最小的凸多边形) 内. (Gauss-Lucas 定理)
 
 ### 解答 5.5-1
 
@@ -60,7 +60,7 @@ $\blacksquare$
 
 ### 解答 5.5-3
 
-由**定义 5.4.1 (复正弦与余弦)**, $\sin{}z=\frac{e^{iz}-e^{-iz}}{2i}$, 其泰勒展开为
+由**定义 5.4.1 (复正弦与余弦)**, $\sin{}z=\frac{e^{iz}-e^{-iz}}{2i}$, 其 Taylor 展开为
 
 $$
 \sin{}z=\sum_{n=0}^{+\infty}\frac{\left(-1\right)^{n}}{\left(2n+1\right)!}z^{2n+1},
@@ -123,7 +123,7 @@ $\blacksquare$
 
 ### 解答 5.5-9
 
-由指数函数 $e^{z}=e^{x}\left(\cos{}y+i\sin{}y\right)$ (**命题 5.3.1 (指数函数)** 及欧拉公式), 记 $z=x+iy$:
+由指数函数 $e^{z}=e^{x}\left(\cos{}y+i\sin{}y\right)$ (**命题 5.3.1 (指数函数)** 及 Euler 公式), 记 $z=x+iy$:
 
 $$
 e^{iz}=e^{i\left(x+iy\right)}=e^{ix-y}=e^{-y}\left(\cos{}x+i\sin{}x\right),
@@ -201,13 +201,13 @@ $\blacksquare$
 
 ### 解答 6.5-8
 
-按**定义 4.2.1 (莫比乌斯变换)**, (i) $\log{}z^{1/2}=\frac12\log{}z$. $\log{}z$ 的虚部是幅角, 取在 $\left(\alpha,\alpha+2\pi\right)$, 故 $\log{}z^{1/2}$ 的虚部取在 $\left(\frac\alpha2,\frac\alpha2+\pi\right)$; 实部 $\frac12\ln\left|z\right|$ 取遍 $\mathbb{R}$. 故 $\log{}z^{1/2}$ 的取值范围为水平带
+按**定义 4.2.1 (Möbius 变换)**, (i) $\log{}z^{1/2}=\frac12\log{}z$. $\log{}z$ 的虚部是幅角, 取在 $\left(\alpha,\alpha+2\pi\right)$, 故 $\log{}z^{1/2}$ 的虚部取在 $\left(\frac\alpha2,\frac\alpha2+\pi\right)$; 实部 $\frac12\ln\left|z\right|$ 取遍 $\mathbb{R}$. 故 $\log{}z^{1/2}$ 的取值范围为水平带
 
 $$
 \left\{\zeta\in\mathbb{C}:\,\frac{\alpha}{2}<\operatorname{Im}\zeta<\frac{\alpha}{2}+\pi\right\}.
 $$
 
-(ii) 记 $w\left(z\right)=\frac{1+iz}{1-iz}$ (莫比乌斯变换), 定义域要求 $w$ 落在 $\log$ 分支的定义域内且 $z\ne\pm{}i$. $\log$ 分支在 $\mathbb{C}$ 去掉幅角为 $\alpha$ 的射线 $R_{\alpha}:=\left\{re^{i\alpha}:r\ge0\right\}$ 上全纯, 故 $f$ 的定义域为
+(ii) 记 $w\left(z\right)=\frac{1+iz}{1-iz}$ (Möbius 变换), 定义域要求 $w$ 落在 $\log$ 分支的定义域内且 $z\ne\pm{}i$. $\log$ 分支在 $\mathbb{C}$ 去掉幅角为 $\alpha$ 的射线 $R_{\alpha}:=\left\{re^{i\alpha}:r\ge0\right\}$ 上全纯, 故 $f$ 的定义域为
 
 $$
 D:=\left\{z\in\mathbb{C}:\,z\ne\pm{}i,\frac{1+iz}{1-iz}\notin{}R_{\alpha}\right\}.

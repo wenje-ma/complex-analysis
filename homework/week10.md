@@ -4,9 +4,9 @@
 > 
 > 区域 $D$ 上的实值 $C^{2}$ 函数 $u$ 称为调和的, 若 $\Delta{}u=u_{xx}+u_{yy}=0$ 于 $D$.
 
-> **定理 16.2.9 (泊松积分)**
+> **定理 16.2.9 (Poisson 积分)**
 > 
-> 圆盘 $B\left(a,R\right)$ 上狄利克雷问题有解
+> 圆盘 $B\left(a,R\right)$ 上 Dirichlet 问题有解
 
 > **定义 17.2.1 (典范元)**
 > 
@@ -20,11 +20,11 @@
 > 
 > $\left(f_{0},U_{0}\right)$ 沿道路 $\gamma$ 全纯延拓到 $\left(f_{1},U_{1}\right)$, 若存在一族典范元 $\left(f_{t},U_{t}\right)_{t\in\left[0,1\right]}$ 使每步为直接延拓且 $f_{0},f_{1}$ 为首末元.
 
-> **定理 18.1.2 (施瓦茨对称原理 I)**
+> **定理 18.1.2 (Schwarz 对称原理 I)**
 > 
 > $D$ 关于实轴对称, $f$ 在 $D^{+}:=D\cap\left\{\operatorname{Im}z>0\right\}$ 全纯, 连续到 $D^{+}\cap\mathbb{R}$ 且在其上取实值, 则 $f$ 延拓为 $D$ 上全纯函数.
 
-> **定理 18.1.3 (施瓦茨对称原理 II)**
+> **定理 18.1.3 (Schwarz 对称原理 II)**
 > 
 > $f$ 在 $D^{+}$ 全纯, 连续到边界线段 $I\subset\mathbb{R}$ 且在其上取实值, 则 $f$ 延拓到 $D^{+}\cup{}I\cup{}D^{-}$ 上, 其中 $D^{-}$ 是 $D^{+}$ 关于实轴的对称, 延拓满足 $f\left(z\right)=\overline{f\left(\overline{z}\right)}$.
 
@@ -63,7 +63,7 @@ $\blacksquare$
 
 ### 解答 16.3-2
 
-按**定义 16.1.1 (调和函数)**, (i) 在极坐标下 $u=\frac{1}{2\pi}\ln{}r$. $u_{r}=\frac{1}{2\pi{}r}$, $u_{rr}=-\frac{1}{2\pi{}r^{2}}$, $u_{\theta\theta}=0$. 由解答 16.3-1 (i) 中的极坐标拉普拉斯算子,
+按**定义 16.1.1 (调和函数)**, (i) 在极坐标下 $u=\frac{1}{2\pi}\ln{}r$. $u_{r}=\frac{1}{2\pi{}r}$, $u_{rr}=-\frac{1}{2\pi{}r^{2}}$, $u_{\theta\theta}=0$. 由解答 16.3-1 (i) 中的极坐标 Laplace 算子,
 
 $$
 \Delta{}u=u_{rr}+\frac1ru_{r}+\frac1{r^{2}}u_{\theta\theta}=-\frac1{2\pi{}r^{2}}+\frac{1}{2\pi{}r^{2}}+0=0,
@@ -71,9 +71,9 @@ $$
 
 故 $u$ 调和于 $A\left(0;0;1\right)$.
 
-(ii) 反设存在全纯 $f=f_{1}+if_{2}$ 使 $f_{1}=u$. 则由柯西-黎曼方程 (极坐标), 共轭调和函数 $f_{2}$ 满足 $r\frac{\partial{}f_{2}}{\partial{}r}=\frac{\partial{}u}{\partial\theta}=0$, $\frac{\partial{}f_{2}}{\partial\theta}=r\frac{\partial{}u}{\partial{}r}=\frac{1}{2\pi}$. 故 $f_{2}$ 与 $r$ 无关且 $\frac{\partial{}f_{2}}{\partial\theta}=\frac{1}{2\pi}$, 即 $f_{2}=\frac{\theta}{2\pi}+c$. 沿 $A$ 内绕原点 $0$ 一圈的闭曲线, $\theta$ 增加 $2\pi$, $f_{2}$ 增加 $1$, 不能回到原值, 与 $f_{2}$ 是单值函数矛盾. 故不存在这样的全纯 $f$.
+(ii) 反设存在全纯 $f=f_{1}+if_{2}$ 使 $f_{1}=u$. 则由 Cauchy-Riemann 方程 (极坐标), 共轭调和函数 $f_{2}$ 满足 $r\frac{\partial{}f_{2}}{\partial{}r}=\frac{\partial{}u}{\partial\theta}=0$, $\frac{\partial{}f_{2}}{\partial\theta}=r\frac{\partial{}u}{\partial{}r}=\frac{1}{2\pi}$. 故 $f_{2}$ 与 $r$ 无关且 $\frac{\partial{}f_{2}}{\partial\theta}=\frac{1}{2\pi}$, 即 $f_{2}=\frac{\theta}{2\pi}+c$. 沿 $A$ 内绕原点 $0$ 一圈的闭曲线, $\theta$ 增加 $2\pi$, $f_{2}$ 增加 $1$, 不能回到原值, 与 $f_{2}$ 是单值函数矛盾. 故不存在这样的全纯 $f$.
 
-(iii) $f$ 具紧支撑于 $\mathbb{D}$, 边界上 $f=\frac{\partial{}f}{\partial{}n}=0$. 取小圆 $B\left(0,\varepsilon\right)$ 挖掉原点, 在 $\mathbb{D}\setminus{}B\left(0,\varepsilon\right)$ 上 $u$ 调和, 由格林第二恒等式:
+(iii) $f$ 具紧支撑于 $\mathbb{D}$, 边界上 $f=\frac{\partial{}f}{\partial{}n}=0$. 取小圆 $B\left(0,\varepsilon\right)$ 挖掉原点, 在 $\mathbb{D}\setminus{}B\left(0,\varepsilon\right)$ 上 $u$ 调和, 由 Green 第二恒等式:
 
 $$
 \int_{\mathbb{D}\setminus{}B\left(0,\varepsilon\right)}u\Delta{}f\,dx\,dy=\int_{\partial{}B\left(0,\varepsilon\right)}\left(u\frac{\partial{}f}{\partial{}n}-f\frac{\partial{}u}{\partial{}n}\right)ds,
@@ -91,17 +91,17 @@ $\blacksquare$
 
 ## 16.3-7
 
-令 $\mathbb{H}:=\left\{\operatorname{Im}z>0\right\}$, 在 $\partial\mathbb{H}$ 上给定一个连续函数 $f$ 且 $\lim_{z\to\infty,z\in\partial\mathbb{H}}f\left(z\right)$ 存在且有限. 试求 $\mathbb{H}$ 上的狄利克雷问题的解 $u$ 使得 $u|_{\partial\mathbb{H}}=f$.
+令 $\mathbb{H}:=\left\{\operatorname{Im}z>0\right\}$, 在 $\partial\mathbb{H}$ 上给定一个连续函数 $f$ 且 $\lim_{z\to\infty,z\in\partial\mathbb{H}}f\left(z\right)$ 存在且有限. 试求 $\mathbb{H}$ 上的 Dirichlet 问题的解 $u$ 使得 $u|_{\partial\mathbb{H}}=f$.
 
 ### 解答 16.3-7
 
-解由上半平面的泊松积分给出:
+解由上半平面的 Poisson 积分给出:
 
 $$
 u\left(x+iy\right)=\frac{y}{\pi}\int_{-\infty}^{+\infty}\frac{f\left(t\right)}{\left(t-x\right)^{2}+y^{2}}\,dt,\quad{}y>0.
 $$
 
-验证: 泊松核 $P_{y}\left(t-x\right):=\frac{y}{\pi\left(\left(t-x\right)^{2}+y^{2}\right)}$ 关于 $\left(x,y\right)$ 是调和的 (它是 $\frac1\pi\operatorname{Im}\frac{1}{t-z}$), 故 $u$ 调和于 $\mathbb{H}$. 又 $\int_{-\infty}^{+\infty}P_{y}\left(t-x\right)dt=1$, 且对 $x_{0}$ 的邻域内 $x$ 一致地有 $P_{y}\left(t-x\right)\to0$ ($t$ 远离 $x_{0}$), 故
+验证: Poisson 核 $P_{y}\left(t-x\right):=\frac{y}{\pi\left(\left(t-x\right)^{2}+y^{2}\right)}$ 关于 $\left(x,y\right)$ 是调和的 (它是 $\frac1\pi\operatorname{Im}\frac{1}{t-z}$), 故 $u$ 调和于 $\mathbb{H}$. 又 $\int_{-\infty}^{+\infty}P_{y}\left(t-x\right)dt=1$, 且对 $x_{0}$ 的邻域内 $x$ 一致地有 $P_{y}\left(t-x\right)\to0$ ($t$ 远离 $x_{0}$), 故
 
 $$
 \lim_{y\to0^{+}}u\left(x_{0}+iy\right)=\lim_{y\to0^{+}}\int{}f\left(t\right)P_{y}\left(t-x_{0}\right)dt=f\left(x_{0}\right),
@@ -113,23 +113,23 @@ $\blacksquare$
 
 ## 16.3-8
 
-令 $u$ 是区域 $D\subset\mathbb{C}$ 上的调和函数. 证明: $\forall\left(x_{0},y_{0}\right)\in{}D$, 都存在 $\left(x_{0},y_{0}\right)$ 的一个邻域 $B_{0}\subset{}D$ 使得 $u$ 在 $B_{0}$ 上可以表示成泰勒级数的形式, 即 $u\left(x,y\right)=\sum_{n\in\mathbb{N}}\sum_{m+k=n}\frac{1}{m!k!}\partial_{x}^{m}\partial_{y}^{k}u\left(x_{0},y_{0}\right)\left(x-x_{0}\right)^{m}\left(y-y_{0}\right)^{k}$, $\forall\left(x,y\right)\in{}B_{0}$.
+令 $u$ 是区域 $D\subset\mathbb{C}$ 上的调和函数. 证明: $\forall\left(x_{0},y_{0}\right)\in{}D$, 都存在 $\left(x_{0},y_{0}\right)$ 的一个邻域 $B_{0}\subset{}D$ 使得 $u$ 在 $B_{0}$ 上可以表示成 Taylor 级数的形式, 即 $u\left(x,y\right)=\sum_{n\in\mathbb{N}}\sum_{m+k=n}\frac{1}{m!k!}\partial_{x}^{m}\partial_{y}^{k}u\left(x_{0},y_{0}\right)\left(x-x_{0}\right)^{m}\left(y-y_{0}\right)^{k}$, $\forall\left(x,y\right)\in{}B_{0}$.
 
 ### 解答 16.3-8
 
-调和函数局部是某全纯函数的实部: 在 $\left(x_{0},y_{0}\right)$ 的圆盘 $B_{0}\subset{}D$ 内存在全纯 $F$ 使 $u=\operatorname{Re}F$ (局部可找共轭调和函数). 记 $z_{0}=x_{0}+iy_{0}$, $F$ 在 $B_{0}$ 内泰勒展开 $F\left(z\right)=\sum_{n=0}^{+\infty}c_{n}\left(z-z_{0}\right)^{n}$. 于是 $u\left(x,y\right)=\operatorname{Re}F\left(z\right)$, 而
+调和函数局部是某全纯函数的实部: 在 $\left(x_{0},y_{0}\right)$ 的圆盘 $B_{0}\subset{}D$ 内存在全纯 $F$ 使 $u=\operatorname{Re}F$ (局部可找共轭调和函数). 记 $z_{0}=x_{0}+iy_{0}$, $F$ 在 $B_{0}$ 内 Taylor 展开 $F\left(z\right)=\sum_{n=0}^{+\infty}c_{n}\left(z-z_{0}\right)^{n}$. 于是 $u\left(x,y\right)=\operatorname{Re}F\left(z\right)$, 而
 
 $$
 F\left(z\right)=\sum_{n=0}^{+\infty}c_{n}\left(\left(x-x_{0}\right)+i\left(y-y_{0}\right)\right)^{n}
 $$
 
-是一关于 $\left(x-x_{0}\right),\left(y-y_{0}\right)$ 的幂级数, 在 $B_{0}$ 内绝对一致收敛, 逐项展开得实幂级数 $u\left(x,y\right)=\sum_{m,k}\frac{1}{m!k!}\partial_{x}^{m}\partial_{y}^{k}u\left(x_{0},y_{0}\right)\left(x-x_{0}\right)^{m}\left(y-y_{0}\right)^{k}$ (实解析函数的泰勒系数公式). 这正是所证.
+是一关于 $\left(x-x_{0}\right),\left(y-y_{0}\right)$ 的幂级数, 在 $B_{0}$ 内绝对一致收敛, 逐项展开得实幂级数 $u\left(x,y\right)=\sum_{m,k}\frac{1}{m!k!}\partial_{x}^{m}\partial_{y}^{k}u\left(x_{0},y_{0}\right)\left(x-x_{0}\right)^{m}\left(y-y_{0}\right)^{k}$ (实解析函数的 Taylor 系数公式). 这正是所证.
 
 $\blacksquare$
 
 ## 16.3-10
 
-(i) 验证 $u\left(x+iy\right)=\frac{1}{\pi}\arctan\frac{y}{x}$ 是上半平面 $\mathbb{H}:=\left\{\left(x,y\right):y>0\right\}$ 上的调和函数且可以连续延拓到除原点外的实轴上, 在正实轴上恒等于 $0$, 在负实轴上恒等于 $1$; (ii) 考虑莫比乌斯变换 $\phi\left(z\right):\mathbb{H}\to\mathbb{D}$, $z\mapsto\frac{i-z}{i+z}$, 验证 $\widetilde{u}:=u\circ\phi^{-1}$ 是 $\mathbb{D}$ 上的调和函数而且可连续延拓到除 $\pm1$ 外的边界 $\partial\mathbb{D}$ 上, 在半圆弧 $\left\{e^{i\theta}:0<\theta<\pi\right\}$ 上等于 $0$, 在半圆弧 $\left\{e^{i\theta}:-\pi<\theta<0\right\}$ 上等于 $1$; (iii) 验证 $\widetilde{u}$ 是它的限定在边界上的函数的泊松积分; (iv) 验证对于任意 $a\in\left(0,1\right)$, 都存在序列 $z_{n}\in\mathbb{D}$, $z_{n}\to1$ (或 $-1$) 使得 $\widetilde{u}\left(z_{n}\right)\to{}a$.
+(i) 验证 $u\left(x+iy\right)=\frac{1}{\pi}\arctan\frac{y}{x}$ 是上半平面 $\mathbb{H}:=\left\{\left(x,y\right):y>0\right\}$ 上的调和函数且可以连续延拓到除原点外的实轴上, 在正实轴上恒等于 $0$, 在负实轴上恒等于 $1$; (ii) 考虑 Möbius 变换 $\phi\left(z\right):\mathbb{H}\to\mathbb{D}$, $z\mapsto\frac{i-z}{i+z}$, 验证 $\widetilde{u}:=u\circ\phi^{-1}$ 是 $\mathbb{D}$ 上的调和函数而且可连续延拓到除 $\pm1$ 外的边界 $\partial\mathbb{D}$ 上, 在半圆弧 $\left\{e^{i\theta}:0<\theta<\pi\right\}$ 上等于 $0$, 在半圆弧 $\left\{e^{i\theta}:-\pi<\theta<0\right\}$ 上等于 $1$; (iii) 验证 $\widetilde{u}$ 是它的限定在边界上的函数的 Poisson 积分; (iv) 验证对于任意 $a\in\left(0,1\right)$, 都存在序列 $z_{n}\in\mathbb{D}$, $z_{n}\to1$ (或 $-1$) 使得 $\widetilde{u}\left(z_{n}\right)\to{}a$.
 
 ### 解答 16.3-10
 
@@ -143,7 +143,7 @@ $$
 
 $\tan\frac{\theta}{2}>0$ 当 $0<\theta<\pi$ (正实轴, $u=0$), $\tan\frac{\theta}{2}<0$ 当 $-\pi<\theta<0$ (负实轴, $u=1$). 因 $\phi$ 是共形等价, $\widetilde{u}=u\circ\phi^{-1}$ 调和于 $\mathbb{D}$ 并连续延拓到 $\partial\mathbb{D}\setminus\left\{\pm1\right\}$, 上半圆弧取 $0$, 下半圆弧取 $1$.
 
-(iii) $\widetilde{u}$ 在 $\partial\mathbb{D}$ 上的边界函数 $g\left(e^{i\theta}\right)$ 为: $0$ 于上半圆弧, $1$ 于下半圆弧 (除 $\pm1$). 由**定理 16.2.9 (泊松积分)**, 圆盘 $\mathbb{D}$ 上以 $g$ 为边界值的调和函数唯一, 而 $\widetilde{u}$ 正是这个解, 故 $\widetilde{u}$ 等于 $g$ 的泊松积分.
+(iii) $\widetilde{u}$ 在 $\partial\mathbb{D}$ 上的边界函数 $g\left(e^{i\theta}\right)$ 为: $0$ 于上半圆弧, $1$ 于下半圆弧 (除 $\pm1$). 由**定理 16.2.9 (Poisson 积分)**, 圆盘 $\mathbb{D}$ 上以 $g$ 为边界值的调和函数唯一, 而 $\widetilde{u}$ 正是这个解, 故 $\widetilde{u}$ 等于 $g$ 的 Poisson 积分.
 
 (iv) $\widetilde{u}$ 在 $\mathbb{D}$ 上调和且不恒等, 在 $\partial\mathbb{D}$ 上 (除 $\pm1$) 取值于 $\left\{0,1\right\}$. 沿从 $\phi\left(0\right)$ 附近到边界点 $1$ (或 $-1$) 的路径, 边界极限在 $1$ 处介于上半圆弧 ($0$) 与下半圆弧 ($1$) 之间. 由连续性, 对任意 $a\in\left(0,1\right)$ 存在该路径上一点, 故可取序列 $z_{n}\to1$ (或 $-1$) 使 $\widetilde{u}\left(z_{n}\right)\to{}a$.
 
