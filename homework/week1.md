@@ -102,10 +102,10 @@ $\blacksquare$
 
 ## 1.5-7
 
-令 $\left\langle\cdot,\cdot\right\rangle$ 是 $\mathbb{R}^{2}$ 上的标准内积, 即 $\left\langle{}X,Y\right\rangle=x_{1}y_{1}+x_{2}y_{2}$ ($X=\left(x_{1},x_{2}\right)\in\mathbb{R}^{2}$, $Y=\left(y_{1},y_{2}\right)\in\mathbb{R}^{2}$); 令 $\left(z,w\right)=z\overline{w}$, $z,w\in\mathbb{C}$, 为 $\mathbb{C}$ 上的厄米特内积. 证明:
+令 $\left\lang\cdot,\cdot\right\rang$ 是 $\mathbb{R}^{2}$ 上的标准内积, 即 $\left\lang{}X,Y\right\rang=x_{1}y_{1}+x_{2}y_{2}$ ($X=\left(x_{1},x_{2}\right)\in\mathbb{R}^{2}$, $Y=\left(y_{1},y_{2}\right)\in\mathbb{R}^{2}$); 令 $\left(z,w\right)=z\overline{w}$, $z,w\in\mathbb{C}$, 为 $\mathbb{C}$ 上的厄米特内积. 证明:
 
 $$
-\left\langle{}z,w\right\rangle=\frac{1}{2}\left(\left(z,w\right)+\left(w,z\right)\right)=\operatorname{Re}\left(z,w\right).
+\left\lang{}z,w\right\rang=\frac{1}{2}\left(\left(z,w\right)+\left(w,z\right)\right)=\operatorname{Re}\left(z,w\right).
 $$
 
 ### 解答 1.5-7
@@ -113,13 +113,13 @@ $$
 把 $z=x_{1}+ix_{2}$, $w=y_{1}+iy_{2}$ 看作 $\mathbb{R}^{2}$ 中的向量 $X=\left(x_{1},x_{2}\right)$, $Y=\left(y_{1},y_{2}\right)$. 由标准内积定义,
 
 $$
-\left\langle{}z,w\right\rangle=\left\langle{}X,Y\right\rangle=x_{1}y_{1}+x_{2}y_{2}.
+\left\lang{}z,w\right\rang=\left\lang{}X,Y\right\rang=x_{1}y_{1}+x_{2}y_{2}.
 $$
 
 另一方面, $\left(z,w\right)=z\overline{w}=\left(x_{1}+ix_{2}\right)\left(y_{1}-iy_{2}\right)=x_{1}y_{1}+x_{2}y_{2}+i\left(x_{2}y_{1}-x_{1}y_{2}\right)$, 故
 
 $$
-\operatorname{Re}\left(z,w\right)=x_{1}y_{1}+x_{2}y_{2}=\left\langle{}z,w\right\rangle.
+\operatorname{Re}\left(z,w\right)=x_{1}y_{1}+x_{2}y_{2}=\left\lang{}z,w\right\rang.
 $$
 
 又因 $\overline{\left(z,w\right)}=\overline{z\overline{w}}=\overline{z}w=\left(w,z\right)$, 得
@@ -128,7 +128,7 @@ $$
 \frac{1}{2}\left(\left(z,w\right)+\left(w,z\right)\right)=\frac{1}{2}\left(\left(z,w\right)+\overline{\left(z,w\right)}\right)=\operatorname{Re}\left(z,w\right).
 $$
 
-故 $\left\langle{}z,w\right\rangle=\frac{1}{2}\left(\left(z,w\right)+\left(w,z\right)\right)=\operatorname{Re}\left(z,w\right)$.
+故 $\left\lang{}z,w\right\rang=\frac{1}{2}\left(\left(z,w\right)+\left(w,z\right)\right)=\operatorname{Re}\left(z,w\right)$.
 
 $\blacksquare$
 
