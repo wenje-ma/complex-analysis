@@ -9,7 +9,7 @@
 令 $z_{1},\cdots,z_{n},w_{1},\cdots,w_{n}$ 为复数. 证明下述 (Lagrange) 等式成立:
 
 $$
-\left|\sum_{j=1}^{n}z_{j}\overline{w}_{j}\right|^{2}=(\sum_{j=1}^{n}\left|z_{j}\right|^{2})(\sum_{j=1}^{n}\left|w_{j}\right|^{2})-\sum_{1\le{}j<{}k\le{}n}\left|z_{j}\overline{w}_{k}-z_{k}\overline{w}_{j}\right|^{2}.
+\lvert\sum_{j=1}^{n}z_{j}\overline{w}_{j}\rvert^{2}=(\sum_{j=1}^{n}\lvert{}z_{j}\rvert^{2})(\sum_{j=1}^{n}\lvert{}w_{j}\rvert^{2})-\sum_{1\le{}j<{}k\le{}n}\lvert{}z_{j}\overline{w}_{k}-z_{k}\overline{w}_{j}\rvert^{2}.
 $$
 
 ## 1.5-7
@@ -28,7 +28,7 @@ $$
 \operatorname{dist}_{\sigma}(a,b)=\text{单位球面~}S\text{~上~}A,B\text{~两点间最短大圆弧长}.
 $$
 
-证明: (i) $\operatorname{dist}_{\sigma}(a,b)=2\arctan\left|\frac{a-b}{1+\overline{a}b}\right|$; (ii) $\rho(a,b)=2\sin\frac{1}{2}\operatorname{dist}_{\sigma}(a,b)$; (iii) $\frac{2}{\pi}\operatorname{dist}_{\sigma}(a,b)\le\rho(a,b)\le\operatorname{dist}_{\sigma}(a,b)$, 其中 $\rho$ 为球弦度量.
+证明: (i) $\operatorname{dist}_{\sigma}(a,b)=2\arctan\lvert\frac{a-b}{1+\overline{a}b}\rvert$; (ii) $\rho(a,b)=2\sin\frac{1}{2}\operatorname{dist}_{\sigma}(a,b)$; (iii) $\frac{2}{\pi}\operatorname{dist}_{\sigma}(a,b)\le\rho(a,b)\le\operatorname{dist}_{\sigma}(a,b)$, 其中 $\rho$ 为球弦度量.
 
 ## 2.5-2
 

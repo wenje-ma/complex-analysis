@@ -38,4 +38,4 @@
 
 ## 22.4-4
 
-令 $\mathcal{F}$ 是区域 $D\subset\mathbb{C}$ 上的一个亚纯函数族. 证明: $\mathcal{F}$ 是 $D$ 上的一个正规族当且仅当对于任意 $z\in{}D$, 都存在它的一个邻域 $U(z)\subset{}D$ 使得 $\left|f(\zeta)\right|<2$ 或者 $\frac1{\left|f(\zeta)\right|}<2$, $\forall\zeta\in{}U(z)$, $\forall{}f\in\mathcal{F}$ (对全族取同一种情形).
+令 $\mathcal{F}$ 是区域 $D\subset\mathbb{C}$ 上的一个亚纯函数族. 证明: $\mathcal{F}$ 是 $D$ 上的一个正规族当且仅当对于任意 $z\in{}D$, 都存在它的一个邻域 $U(z)\subset{}D$ 使得 $\lvert{}f(\zeta)\rvert<2$ 或者 $\frac1{\lvert{}f(\zeta)\rvert}<2$, $\forall\zeta\in{}U(z)$, $\forall{}f\in\mathcal{F}$ (对全族取同一种情形).

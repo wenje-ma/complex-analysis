@@ -26,7 +26,7 @@
 
 ## 6.5-4
 
-令 $f$ 是对数函数在区域 $\mathbb{C}\setminus[0,+\infty)$ 上的全纯分支, 且 $f(-i)=-\frac{i\pi}{2}$. 确定下述函数值: (i) $f(i)$; (ii) $f(-e)$; (iii) $f(-1-\frac{i}{\sqrt3})$; (iv) $f((-1-\frac{i}{\sqrt3})^{2})$.
+令 $f$ 是对数函数在区域 $\mathbb{C}\setminus\left[0,+\infty\right)$ 上的全纯分支, 且 $f(-i)=-\frac{i\pi}{2}$. 确定下述函数值: (i) $f(i)$; (ii) $f(-e)$; (iii) $f(-1-\frac{i}{\sqrt3})$; (iv) $f((-1-\frac{i}{\sqrt3})^{2})$.
 
 ## 6.5-6
 

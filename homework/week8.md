@@ -19,12 +19,12 @@ $$
 令 $f$ 是区域 $D$ 上的全纯函数, $\gamma$ 是 $D$ 上的 Jordan 闭曲线且 $\gamma$ 的内区域全都包含在 $D$ 中. 证明: 对于 $\gamma$ 内区域中的任意一点 $z$, 都存在 $\gamma$ 上的一点 $w$ 使得
 
 $$
-\left|\frac{f(z)-f(w)}{z-w}\right|\ge\left|f'(z)\right|.
+\lvert\frac{f(z)-f(w)}{z-w}\rvert\ge\lvert{}f'(z)\rvert.
 $$
 
 ## 13.4-1
 
-令 $f$ 是区域 $\mathbb{C}\setminus\{0\}$ 上的全纯函数而且 $\left|f(z)\right|\le\frac{\left|z\right|+1}{\left|z\right|}$, $\forall{}z\in\mathbb{C}\setminus\{0\}$. 证明: $f$ 是常值函数.
+令 $f$ 是区域 $\mathbb{C}\setminus\{0\}$ 上的全纯函数而且 $\lvert{}f(z)\rvert\le\frac{\lvert{}z\rvert+1}{\lvert{}z\rvert}$, $\forall{}z\in\mathbb{C}\setminus\{0\}$. 证明: $f$ 是常值函数.
 
 ## 13.4-2
 
@@ -32,7 +32,7 @@ $$
 
 ## 13.4-3
 
-令 $f$ 是 $\mathbb{C}\setminus\{0\}$ 上的全纯函数, 请问下述不等式是否可能成立: $\left|f(z)\right|>e^{\frac{1}{\left|z\right|}}$, $\forall{}z\in\mathbb{C}\setminus\{0\}$? 请说明你的理由.
+令 $f$ 是 $\mathbb{C}\setminus\{0\}$ 上的全纯函数, 请问下述不等式是否可能成立: $\lvert{}f(z)\rvert>e^{\frac{1}{\lvert{}z\rvert}}$, $\forall{}z\in\mathbb{C}\setminus\{0\}$? 请说明你的理由.
 
 ## 13.4-4
 
@@ -44,8 +44,8 @@ $$
 
 ## 13.4-12
 
-令 $a\in\mathbb{C}$ 是函数 $f$ 的本性奇点. 证明: $\lim_{\varepsilon\to0}\varepsilon^{n}\max\{\left|f(z)\right|:\,\left|z-a\right|=\varepsilon\}=+\infty$, $\forall{}n\in\mathbb{N}$.
+令 $a\in\mathbb{C}$ 是函数 $f$ 的本性奇点. 证明: $\lim_{\varepsilon\to0}\varepsilon^{n}\max\{\lvert{}f(z)\rvert:\,\lvert{}z-a\rvert=\varepsilon\}=+\infty$, $\forall{}n\in\mathbb{N}$.
 
 ## 13.4-17
 
-称集合 $\mathcal{E}\subset\mathbb{C}$ 是 Hausdorff 长度零的, 如果对任意 $\varepsilon>0$ 都存在它的由可数多个开圆盘组成的开覆盖, 且这些圆盘半径之和不超过 $\varepsilon$. 令 $G\subset\mathbb{C}$ 是区域, $\mathcal{E}\subset{}G$ 是 Hausdorff 长度零的紧子集, $f$ 是开集 $G\setminus\mathcal{E}$ 上的全纯函数. 假设存在 $M>0$ 使得 $\left|f(z)\right|\le{}M$, $\forall{}z\in{}G\setminus\mathcal{E}$. 证明: 存在 $G$ 上的全纯函数 $g$ 使得 $g(z)=f(z)$, $\forall{}z\in{}G\setminus\mathcal{E}$.
+称集合 $\mathcal{E}\subset\mathbb{C}$ 是 Hausdorff 长度零的, 如果对任意 $\varepsilon>0$ 都存在它的由可数多个开圆盘组成的开覆盖, 且这些圆盘半径之和不超过 $\varepsilon$. 令 $G\subset\mathbb{C}$ 是区域, $\mathcal{E}\subset{}G$ 是 Hausdorff 长度零的紧子集, $f$ 是开集 $G\setminus\mathcal{E}$ 上的全纯函数. 假设存在 $M>0$ 使得 $\lvert{}f(z)\rvert\le{}M$, $\forall{}z\in{}G\setminus\mathcal{E}$. 证明: 存在 $G$ 上的全纯函数 $g$ 使得 $g(z)=f(z)$, $\forall{}z\in{}G\setminus\mathcal{E}$.

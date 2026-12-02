@@ -6,7 +6,7 @@
 
 ## 16.3-2
 
-令 $u=\frac{1}{2\pi}\log\left|z\right|$, $z\in{}A(0;0;1):=\{0<\left|z\right|<1\}$. 证明: (i) $u$ 是圆环 $A(0;0;1)$ 上的调和函数; (ii) 不存在 $A(0;0;1)$ 上的全纯函数 $f$ 使得 $\operatorname{Re}f=u$; (iii) 令 $f$ 是开圆盘 $\mathbb{D}$ 上具有紧支撑的光滑 (实) 函数, 则 $\int_{\mathbb{D}}u(z)\Delta{}f(z)\,dx\,dy=f(0)$.
+令 $u=\frac{1}{2\pi}\log\lvert{}z\rvert$, $z\in{}A(0;0;1):=\{0<\lvert{}z\rvert<1\}$. 证明: (i) $u$ 是圆环 $A(0;0;1)$ 上的调和函数; (ii) 不存在 $A(0;0;1)$ 上的全纯函数 $f$ 使得 $\operatorname{Re}f=u$; (iii) 令 $f$ 是开圆盘 $\mathbb{D}$ 上具有紧支撑的光滑 (实) 函数, 则 $\int_{\mathbb{D}}u(z)\Delta{}f(z)\,dx\,dy=f(0)$.
 
 ## 16.3-7
 
@@ -34,8 +34,8 @@
 
 ## 17.4-5
 
-令 $U_{0}=B(1,1):=\{\left|z-1\right|<1\}$, $f_{0}$ 为对数函数 $\operatorname{Log}z$ 在 $U_{0}$ 上的一个全纯分支. 对任意 $n\in\mathbb{Z}\setminus\{0\}$, 令 $\gamma_{n}(t)=e^{2\pi{}int}$, $t\in[0,1]$. 给出元 $(f_{0},U_{0})$ 沿道路 $\gamma_{n}$ 的延拓族 $(f_{t},U_{t})$, 并说明 $f_{1}=f_{0}+2n\pi{}i$.
+令 $U_{0}=B(1,1):=\{\lvert{}z-1\rvert<1\}$, $f_{0}$ 为对数函数 $\operatorname{Log}z$ 在 $U_{0}$ 上的一个全纯分支. 对任意 $n\in\mathbb{Z}\setminus\{0\}$, 令 $\gamma_{n}(t)=e^{2\pi{}int}$, $t\in[0,1]$. 给出元 $(f_{0},U_{0})$ 沿道路 $\gamma_{n}$ 的延拓族 $(f_{t},U_{t})$, 并说明 $f_{1}=f_{0}+2n\pi{}i$.
 
 ## 17.4-8
 
-令级数 $\sum_{n=0}^{+\infty}c_{n}z^{n}$ 的收敛半径为 $R=1$, $c_{n}\ge0$, $n=1,2,\cdots$, 而 $f(z)$ 是它的和函数. 证明: (i) $\alpha_{k}=\frac{f^{(k)}(\frac12)}{k!}\ge0$ ($k=0,1,2,\cdots$); (ii) 令 $\beta_{k}=\frac{f^{(k)}(\frac{e^{i\theta}}{2})}{k!}$, 则有 $\left|\beta_{k}\right|\le\alpha_{k}$; (iii) $z=1$ 是和函数 $f$ 的一个奇点.
+令级数 $\sum_{n=0}^{+\infty}c_{n}z^{n}$ 的收敛半径为 $R=1$, $c_{n}\ge0$, $n=1,2,\cdots$, 而 $f(z)$ 是它的和函数. 证明: (i) $\alpha_{k}=\frac{f^{(k)}(\frac12)}{k!}\ge0$ ($k=0,1,2,\cdots$); (ii) 令 $\beta_{k}=\frac{f^{(k)}(\frac{e^{i\theta}}{2})}{k!}$, 则有 $\lvert\beta_{k}\rvert\le\alpha_{k}$; (iii) $z=1$ 是和函数 $f$ 的一个奇点.
