@@ -8,7 +8,7 @@ $$
 \{\frac{f(z)-f(z_{0})}{z-z_{0}}\}
 $$
 
-的极限点的集合组成了以 $\frac{\partial{}f}{\partial{}z}(z_{0})$ 为圆心, 半径为 $|\frac{\partial{}f}{\partial\overline{z}}(z_{0})|$ 的圆.
+的极限点的集合组成了以 $\frac{\partial{}f}{\partial{}z}(z_{0})$ 为圆心, 半径为 $\left|\frac{\partial{}f}{\partial\overline{z}}(z_{0})\right|$ 的圆.
 
 ## 3.4-3
 
@@ -31,7 +31,7 @@ $$
 
 ## 3.4-7
 
-令 $a,b,c\in\mathbb{C}$ 和函数 $f:\mathbb{C}\to\mathbb{C}$ 为 $f(z)=az^{2}+b|z|^{2}+c\overline{z}^{2}$. 证明: $f$ 在 $z\in\mathbb{C}$ 处可导当且仅当 $bz+2c\overline{z}=0$.
+令 $a,b,c\in\mathbb{C}$ 和函数 $f:\mathbb{C}\to\mathbb{C}$ 为 $f(z)=az^{2}+b\left|z\right|^{2}+c\overline{z}^{2}$. 证明: $f$ 在 $z\in\mathbb{C}$ 处可导当且仅当 $bz+2c\overline{z}=0$.
 
 ## 3.4-9
 

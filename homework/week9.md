@@ -22,7 +22,7 @@
 
 ## 14.3-11
 
-令 $f$ 是 $\mathbb{C}$ 上的全纯函数, $R>0$, $a,b\in\mathbb{C}$ 且 $|a|,|b|<{}R$. (i) 计算积分 $\int_{\gamma}\frac{f(z)}{(z-a)(z-b)}\,dz$, 其中 $\gamma(t)=Re^{it}$, $t\in[0,2\pi]$; (ii) 利用 (i) 中的积分证明 Liouville 定理: $\mathbb{C}$ 上的有界全纯函数都是常值的.
+令 $f$ 是 $\mathbb{C}$ 上的全纯函数, $R>0$, $a,b\in\mathbb{C}$ 且 $\left|a\right|,\left|b\right|<{}R$. (i) 计算积分 $\int_{\gamma}\frac{f(z)}{(z-a)(z-b)}\,dz$, 其中 $\gamma(t)=Re^{it}$, $t\in[0,2\pi]$; (ii) 利用 (i) 中的积分证明 Liouville 定理: $\mathbb{C}$ 上的有界全纯函数都是常值的.
 
 ## 14.3-16
 
@@ -34,7 +34,7 @@
 
 ## 15.4-8
 
-令 $P$ 和 $Q$ 为多项式且 $\deg{}Q\ge\deg{}P+2$, $g=\frac{P}{Q}$ 和 $f(z)=g(z)\cot\pi{}z$. 令 $Z(Q)$ 为 $Q$ 的零点所组成的集合. (i) 证明: 存在 $M>0$ 和 $R>0$ 使得 $|g(z)|\le\frac{M}{|z|^{2}}$, $\forall{}z\notin\{|z|\le{}R\}$; (ii) 令 $N\in\mathbb{N}$ 且 $N>R$, 取四条边分别落在直线 $\operatorname{Re}z=\pm(N+\frac12)$ 和 $\operatorname{Im}z=\pm{}N$ 上的长方形 $C_{N}$, 证明: $\lim_{N\to\infty}\int_{C_{N}}f(z)\,dz=0$; (iii) 证明: 任意 $n\in\mathbb{Z}\setminus{}Z(Q)$, $\operatorname{Res}_{z=n}f=\frac{g(n)}{\pi}$; (iv) 证明: $\sum_{n=-\infty}^{+\infty}\operatorname{Res}_{z=n}f=-\sum_{a\in{}Z(Q)\setminus\mathbb{Z}}\operatorname{Res}_{z=a}f$; (v) 取 $g(z)=\frac{1}{z^{2}+c^{2}}$, $c>0$, 计算 $\sum_{n=1}^{+\infty}\frac{1}{n^{2}+c^{2}}$.
+令 $P$ 和 $Q$ 为多项式且 $\deg{}Q\ge\deg{}P+2$, $g=\frac{P}{Q}$ 和 $f(z)=g(z)\cot\pi{}z$. 令 $Z(Q)$ 为 $Q$ 的零点所组成的集合. (i) 证明: 存在 $M>0$ 和 $R>0$ 使得 $\left|g(z)\right|\le\frac{M}{\left|z\right|^{2}}$, $\forall{}z\notin\{\left|z\right|\le{}R\}$; (ii) 令 $N\in\mathbb{N}$ 且 $N>R$, 取四条边分别落在直线 $\operatorname{Re}z=\pm(N+\frac12)$ 和 $\operatorname{Im}z=\pm{}N$ 上的长方形 $C_{N}$, 证明: $\lim_{N\to\infty}\int_{C_{N}}f(z)\,dz=0$; (iii) 证明: 任意 $n\in\mathbb{Z}\setminus{}Z(Q)$, $\operatorname{Res}_{z=n}f=\frac{g(n)}{\pi}$; (iv) 证明: $\sum_{n=-\infty}^{+\infty}\operatorname{Res}_{z=n}f=-\sum_{a\in{}Z(Q)\setminus\mathbb{Z}}\operatorname{Res}_{z=a}f$; (v) 取 $g(z)=\frac{1}{z^{2}+c^{2}}$, $c>0$, 计算 $\sum_{n=1}^{+\infty}\frac{1}{n^{2}+c^{2}}$.
 
 ## 15.4-13
 

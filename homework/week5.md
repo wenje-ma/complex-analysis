@@ -2,7 +2,7 @@
 
 ## 9.4-2
 
-令 $f$ 是单位圆盘 $\mathbb{D}:=\{z\in\mathbb{C}:|z|<1\}$ 上的全纯函数而且 $|f'(z)|\le\frac{1}{1-|z|}$, $\forall{}z\in\mathbb{D}$. 证明: 函数 $f$ 在 $z=0$ 处的 Taylor 级数的系数 $c_{n}$ 都满足 $|c_{n}|<{}e$, $\forall{}n\in\mathbb{N}\setminus\{0\}$.
+令 $f$ 是单位圆盘 $\mathbb{D}:=\{z\in\mathbb{C}:\left|z\right|<1\}$ 上的全纯函数而且 $\left|f'(z)\right|\le\frac{1}{1-\left|z\right|}$, $\forall{}z\in\mathbb{D}$. 证明: 函数 $f$ 在 $z=0$ 处的 Taylor 级数的系数 $c_{n}$ 都满足 $\left|c_{n}\right|<{}e$, $\forall{}n\in\mathbb{N}\setminus\{0\}$.
 
 ## 9.4-4
 
@@ -10,14 +10,14 @@
 
 ## 9.4-6
 
-令 $f,g$ 是 $\mathbb{D}:=\{z\in\mathbb{C}:|z|<1\}$ 上的全纯函数且不取零值. 证明: 若 $\frac{f'(x_{n})}{f(x_{n})}=\frac{g'(x_{n})}{g(x_{n})}$, 其中 $x_{n}=\frac{1}{n}$, $n=2,3,\cdots$, 则 $f=cg$, $c\in\mathbb{C}$.
+令 $f,g$ 是 $\mathbb{D}:=\{z\in\mathbb{C}:\left|z\right|<1\}$ 上的全纯函数且不取零值. 证明: 若 $\frac{f'(x_{n})}{f(x_{n})}=\frac{g'(x_{n})}{g(x_{n})}$, 其中 $x_{n}=\frac{1}{n}$, $n=2,3,\cdots$, 则 $f=cg$, $c\in\mathbb{C}$.
 
 ## 9.4-8
 
-(Borel-Carathéodory 不等式) 令 $f$ 是闭圆盘 $\{z\in\mathbb{C}:|z|\le{}R\}$ 上的全纯函数, $\sum_{k=0}^{\infty}a_{k}z^{k}$ 为 $f$ 在 $0$ 处的 Taylor 级数. 证明:
+(Borel-Carathéodory 不等式) 令 $f$ 是闭圆盘 $\{z\in\mathbb{C}:\left|z\right|\le{}R\}$ 上的全纯函数, $\sum_{k=0}^{\infty}a_{k}z^{k}$ 为 $f$ 在 $0$ 处的 Taylor 级数. 证明:
 
 $$
-|a_{k}|R^{k}\le4\max_{0\le\theta\le2\pi}\operatorname{Re}f(Re^{i\theta})+4|f(0)|,\quad\forall{}k\in\mathbb{N}.
+\left|a_{k}\right|R^{k}\le4\max_{0\le\theta\le2\pi}\operatorname{Re}f(Re^{i\theta})+4\left|f(0)\right|,\quad\forall{}k\in\mathbb{N}.
 $$
 
 ## 9.4-10
@@ -34,11 +34,11 @@ $$
 
 ## 9.4-15
 
-是否存在 $\mathbb{C}$ 上的全纯函数 $f(z)$ 满足 $|f(z)|>|z|$, $\forall{}z\in\mathbb{C}$?
+是否存在 $\mathbb{C}$ 上的全纯函数 $f(z)$ 满足 $\left|f(z)\right|>\left|z\right|$, $\forall{}z\in\mathbb{C}$?
 
 ## 9.4-17
 
-令 $f:\mathbb{C}\to\mathbb{D}=\{|z|<1\}$ 是 $\mathbb{C}$ 上的全纯函数且 $f(2)=\frac{2+i}{8}$, 求 $f(10)$ 的值.
+令 $f:\mathbb{C}\to\mathbb{D}=\{\left|z\right|<1\}$ 是 $\mathbb{C}$ 上的全纯函数且 $f(2)=\frac{2+i}{8}$, 求 $f(10)$ 的值.
 
 ## 9.4-18
 

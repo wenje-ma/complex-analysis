@@ -10,11 +10,11 @@
 
 ## 18.4-7
 
-令 $f(z)$ 为圆环 $A(0;1;2):=\{1<|z|<2\}$ 上的全纯函数, $\gamma$ 是圆周 $|z|=2$ 上的一段圆弧, $f(z)$ 在 $A(0;1;2)\cup\gamma$ 上连续, 且 $f$ 在 $\gamma$ 上恒取零值. 证明: $f(z)\equiv0$.
+令 $f(z)$ 为圆环 $A(0;1;2):=\{1<\left|z\right|<2\}$ 上的全纯函数, $\gamma$ 是圆周 $\left|z\right|=2$ 上的一段圆弧, $f(z)$ 在 $A(0;1;2)\cup\gamma$ 上连续, 且 $f$ 在 $\gamma$ 上恒取零值. 证明: $f(z)\equiv0$.
 
 ## 19.3-1
 
-令 $\mathcal{E}_{0}(z)=1-z$, $\mathcal{E}_{k}(z)=(1-z)e^{z+\frac{z^{2}}{2}+\cdots+\frac{z^{k}}{k}}$, $k\ge1$. 证明: 存在常数 $c,c',c''>0$ 使得 (i) 若 $|z|\le\frac12$, 则 $|1-\mathcal{E}_{k}(z)|\le{}c|z|^{k+1}$, $k\ge0$; (ii) 若 $|z|\le\frac12$, 则 $|\mathcal{E}_{k}|\ge{}e^{-c'|z|^{k+1}}$, $k\ge0$; (iii) 若 $|z|\ge\frac12$, 则 $|\mathcal{E}_{k}|\ge|1-z|e^{-c'|z|^{k}}$, $k\ge0$.
+令 $\mathcal{E}_{0}(z)=1-z$, $\mathcal{E}_{k}(z)=(1-z)e^{z+\frac{z^{2}}{2}+\cdots+\frac{z^{k}}{k}}$, $k\ge1$. 证明: 存在常数 $c,c',c''>0$ 使得 (i) 若 $\left|z\right|\le\frac12$, 则 $\left|1-\mathcal{E}_{k}(z)\right|\le{}c\left|z\right|^{k+1}$, $k\ge0$; (ii) 若 $\left|z\right|\le\frac12$, 则 $\left|\mathcal{E}_{k}\right|\ge{}e^{-c'\left|z\right|^{k+1}}$, $k\ge0$; (iii) 若 $\left|z\right|\ge\frac12$, 则 $\left|\mathcal{E}_{k}\right|\ge\left|1-z\right|e^{-c'\left|z\right|^{k}}$, $k\ge0$.
 
 ## 19.3-2
 
@@ -38,4 +38,4 @@
 
 ## 20.3-2
 
-令序列 $a_{n}\in\mathbb{C}$, $n\in\mathbb{N}$, 满足估计 $|a_{n}|\le{}Cn^{k}$, 证明: 级数 $\sum_{n=1}^{+\infty}a_{n}n^{-z}$ 在半平面 $\{\operatorname{Re}z>k+1\}$ 上是全纯的.
+令序列 $a_{n}\in\mathbb{C}$, $n\in\mathbb{N}$, 满足估计 $\left|a_{n}\right|\le{}Cn^{k}$, 证明: 级数 $\sum_{n=1}^{+\infty}a_{n}n^{-z}$ 在半平面 $\{\operatorname{Re}z>k+1\}$ 上是全纯的.

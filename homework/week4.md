@@ -2,11 +2,11 @@
 
 ## 7.4-1
 
-(i) 令 $P(z)=z^{n}+a_{n-1}z^{n-1}+\cdots+a_{0}$ 是首 $1$ 的多项式. 证明: $\max_{|z|=1}|P(z)|\ge1$. (ii) 是否存在多项式 $P(z)=\sum_{j=1}^{n}a_{j}z^{j}$ 使得 $\max_{|z|=1}|P(z)-\frac{1}{z^{2}}|<1$?
+(i) 令 $P(z)=z^{n}+a_{n-1}z^{n-1}+\cdots+a_{0}$ 是首 $1$ 的多项式. 证明: $\max_{\left|z\right|=1}\left|P(z)\right|\ge1$. (ii) 是否存在多项式 $P(z)=\sum_{j=1}^{n}a_{j}z^{j}$ 使得 $\max_{\left|z\right|=1}\left|P(z)-\frac{1}{z^{2}}\right|<1$?
 
 ## 7.4-3
 
-计算积分: (i) $\int_{|z|=1}(z+\frac{1}{z})^{2n}\frac{1}{z}\,dz$ ($n\in\mathbb{N}$); (ii) $\int_{|z|=r}\frac{1}{(z-a)(z-b)}\,dz$, $|a|<{}r<|b|$.
+计算积分: (i) $\int_{\left|z\right|=1}(z+\frac{1}{z})^{2n}\frac{1}{z}\,dz$ ($n\in\mathbb{N}$); (ii) $\int_{\left|z\right|=r}\frac{1}{(z-a)(z-b)}\,dz$, $\left|a\right|<{}r<\left|b\right|$.
 
 ## 7.4-5
 
