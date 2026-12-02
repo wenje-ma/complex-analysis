@@ -18,7 +18,7 @@
 
 ## 16.3-10
 
-(i) 验证 $u(x+iy)=\frac{1}{\pi}\arctan\frac{y}{x}$ 是上半平面 $\mathbb{H}:=\{(x,y):y>0\}$ 上的调和函数且可以连续延拓到除原点外的实轴上, 在正实轴上恒等于 $0$, 在负实轴上恒等于 $1$; (ii) 考虑 Möbius 变换 $\phi(z):\mathbb{H}\to\mathbb{D}$, $z\mapsto\frac{i-z}{i+z}$, 验证 $\widetilde{u}:=u\circ\phi^{-1}$ 是 $\mathbb{D}$ 上的调和函数而且可连续延拓到除 $\pm1$ 外的边界 $\partial\mathbb{D}$ 上, 在半圆弧 $\{e^{i\theta}:0<\theta<\pi\}$ 上等于 $0$, 在半圆弧 $\{e^{i\theta}:-\pi<\theta<0\}$ 上等于 $1$; (iii) 验证 $\widetilde{u}$ 是它的限定在边界上的函数的 Poisson 积分; (iv) 验证对于任意 $a\in(0,1)$, 都存在序列 $z_{n}\in\mathbb{D}$, $z_{n}\to1$ (或 $-1$) 使得 $\widetilde{u}(z_{n})\to{}a$.
+(i) 验证 $u(x+iy)=\frac{1}{\pi}\arctan\frac{y}{x}$ 是上半平面 $\mathbb{H}:=\{(x,y):y>0\}$ 上的调和函数且可以连续延拓到除原点外的实轴上, 在正实轴上恒等于 $0$, 在负实轴上恒等于 $1$; (ii) 考虑 Möbius 变换 $\phi(z):\mathbb{H}\to\mathbb{D}$, $z\mapsto\frac{i-z}{i+z}$, 验证 $\tilde{u}:=u\circ\phi^{-1}$ 是 $\mathbb{D}$ 上的调和函数而且可连续延拓到除 $\pm1$ 外的边界 $\partial\mathbb{D}$ 上, 在半圆弧 $\{e^{i\theta}:0<\theta<\pi\}$ 上等于 $0$, 在半圆弧 $\{e^{i\theta}:-\pi<\theta<0\}$ 上等于 $1$; (iii) 验证 $\tilde{u}$ 是它的限定在边界上的函数的 Poisson 积分; (iv) 验证对于任意 $a\in(0,1)$, 都存在序列 $z_{n}\in\mathbb{D}$, $z_{n}\to1$ (或 $-1$) 使得 $\tilde{u}(z_{n})\to{}a$.
 
 ## 17.4-1
 

@@ -8,7 +8,7 @@ $$
 \{\frac{f(z)-f(z_{0})}{z-z_{0}}\}
 $$
 
-的极限点的集合组成了以 $\frac{\partial{}f}{\partial{}z}(z_{0})$ 为圆心, 半径为 $\lvert\frac{\partial{}f}{\partial\overline{z}}(z_{0})\rvert$ 的圆.
+的极限点的集合组成了以 $\frac{\partial{}f}{\partial{}z}(z_{0})$ 为圆心, 半径为 $\lvert\frac{\partial{}f}{\partial\bar{z}}(z_{0})\rvert$ 的圆.
 
 ## 3.4-3
 
@@ -31,7 +31,7 @@ $$
 
 ## 3.4-7
 
-令 $a,b,c\in\mathbb{C}$ 和函数 $f:\mathbb{C}\to\mathbb{C}$ 为 $f(z)=az^{2}+b\lvert{}z\rvert^{2}+c\overline{z}^{2}$. 证明: $f$ 在 $z\in\mathbb{C}$ 处可导当且仅当 $bz+2c\overline{z}=0$.
+令 $a,b,c\in\mathbb{C}$ 和函数 $f:\mathbb{C}\to\mathbb{C}$ 为 $f(z)=az^{2}+b\lvert{}z\rvert^{2}+c\bar{z}^{2}$. 证明: $f$ 在 $z\in\mathbb{C}$ 处可导当且仅当 $bz+2c\bar{z}=0$.
 
 ## 3.4-9
 
@@ -39,7 +39,7 @@ $$
 
 ## 4.5-1
 
-证明: 任意一个 Möbius 变换 $\lambda$ 在扩充复平面上至少有一个不动点, 即至少存在一个 $z_{0}\in\widehat{\mathbb{C}}$ 使得 $\lambda(z_{0})=z_{0}$; 若它有三个不动点, 那么它只能是恒同映射.
+证明: 任意一个 Möbius 变换 $\lambda$ 在扩充复平面上至少有一个不动点, 即至少存在一个 $z_{0}\in\hat{\mathbb{C}}$ 使得 $\lambda(z_{0})=z_{0}$; 若它有三个不动点, 那么它只能是恒同映射.
 
 ## 4.5-3
 

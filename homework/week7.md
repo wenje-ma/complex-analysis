@@ -10,7 +10,7 @@
 
 ## 11.3-9
 
-令 $\Omega\subset\mathbb{C}$ 是区域, $H(\Omega)$ 是 $\Omega$ 到开单位圆盘 $\mathbb{D}:=\{\lvert{}z\rvert<1\}$ 上的所有全纯函数组成的集合, 取定 $z_{0}\in\Omega$, 对于任意 $f\in{}H(\Omega)$, 令 $g_{f}(z)=\frac{f(z)-f(z_{0})}{1-\overline{f(z_{0})}f(z)}$. 证明:
+令 $\Omega\subset\mathbb{C}$ 是区域, $H(\Omega)$ 是 $\Omega$ 到开单位圆盘 $\mathbb{D}:=\{\lvert{}z\rvert<1\}$ 上的所有全纯函数组成的集合, 取定 $z_{0}\in\Omega$, 对于任意 $f\in{}H(\Omega)$, 令 $g_{f}(z)=\frac{f(z)-f(z_{0})}{1-\bar{f(z_{0})}f(z)}$. 证明:
 
 (i) $g_{f}'(z_{0})=f'(z_{0})(1-\lvert{}f(z_{0})\rvert^{2})^{-1}$;
 

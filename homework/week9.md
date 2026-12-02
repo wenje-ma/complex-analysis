@@ -38,4 +38,4 @@
 
 ## 15.4-13
 
-假设区域 $D\subset\mathbb{C}$ 的边界为分段光滑的 Jordan 闭道路 $\Gamma$, $g$ 为 $\overline{D}=D\cup\Gamma$ 上的全纯函数, $f$ 是 $D$ 上的亚纯函数且在 $D$ 上只有有限多的零点和极点. 证明: $\frac{1}{2\pi{}i}\int_{\Gamma}g(z)\frac{f'(z)}{f(z)}\,dz=\sum_{j=1}^{n}r_{j}g(a_{j})-\sum_{k=1}^{m}s_{k}g(p_{k})$, 其中 $a_{j}$ 是 $f$ 的 $r_{j}$ 阶零点, $j=1,\ldots,n$, $p_{k}$ 是 $f$ 的 $s_{k}$ 阶极点, $k=1,\ldots,n$.
+假设区域 $D\subset\mathbb{C}$ 的边界为分段光滑的 Jordan 闭道路 $\Gamma$, $g$ 为 $\bar{D}=D\cup\Gamma$ 上的全纯函数, $f$ 是 $D$ 上的亚纯函数且在 $D$ 上只有有限多的零点和极点. 证明: $\frac{1}{2\pi{}i}\int_{\Gamma}g(z)\frac{f'(z)}{f(z)}\,dz=\sum_{j=1}^{n}r_{j}g(a_{j})-\sum_{k=1}^{m}s_{k}g(p_{k})$, 其中 $a_{j}$ 是 $f$ 的 $r_{j}$ 阶零点, $j=1,\ldots,n$, $p_{k}$ 是 $f$ 的 $s_{k}$ 阶极点, $k=1,\ldots,n$.

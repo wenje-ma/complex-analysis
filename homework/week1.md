@@ -9,12 +9,12 @@
 令 $z_{1},\cdots,z_{n},w_{1},\cdots,w_{n}$ 为复数. 证明下述 (Lagrange) 等式成立:
 
 $$
-\lvert\sum_{j=1}^{n}z_{j}\overline{w}_{j}\rvert^{2}=(\sum_{j=1}^{n}\lvert{}z_{j}\rvert^{2})(\sum_{j=1}^{n}\lvert{}w_{j}\rvert^{2})-\sum_{1\le{}j<{}k\le{}n}\lvert{}z_{j}\overline{w}_{k}-z_{k}\overline{w}_{j}\rvert^{2}.
+\lvert\sum_{j=1}^{n}z_{j}\bar{w}_{j}\rvert^{2}=(\sum_{j=1}^{n}\lvert{}z_{j}\rvert^{2})(\sum_{j=1}^{n}\lvert{}w_{j}\rvert^{2})-\sum_{1\le{}j<{}k\le{}n}\lvert{}z_{j}\bar{w}_{k}-z_{k}\bar{w}_{j}\rvert^{2}.
 $$
 
 ## 1.5-7
 
-令 $\lang\cdot,\cdot\rang$ 是 $\mathbb{R}^{2}$ 上的标准内积, 即 $\lang{}X,Y\rang=x_{1}y_{1}+x_{2}y_{2}$ ($X=(x_{1},x_{2})\in\mathbb{R}^{2}$, $Y=(y_{1},y_{2})\in\mathbb{R}^{2}$); 令 $(z,w)=z\overline{w}$, $z,w\in\mathbb{C}$, 为 $\mathbb{C}$ 上的厄米特内积. 证明:
+令 $\lang\cdot,\cdot\rang$ 是 $\mathbb{R}^{2}$ 上的标准内积, 即 $\lang{}X,Y\rang=x_{1}y_{1}+x_{2}y_{2}$ ($X=(x_{1},x_{2})\in\mathbb{R}^{2}$, $Y=(y_{1},y_{2})\in\mathbb{R}^{2}$); 令 $(z,w)=z\bar{w}$, $z,w\in\mathbb{C}$, 为 $\mathbb{C}$ 上的厄米特内积. 证明:
 
 $$
 \lang{}z,w\rang=\frac{1}{2}((z,w)+(w,z))=\operatorname{Re}(z,w).
@@ -28,7 +28,7 @@ $$
 \operatorname{dist}_{\sigma}(a,b)=\text{单位球面~}S\text{~上~}A,B\text{~两点间最短大圆弧长}.
 $$
 
-证明: (i) $\operatorname{dist}_{\sigma}(a,b)=2\arctan\lvert\frac{a-b}{1+\overline{a}b}\rvert$; (ii) $\rho(a,b)=2\sin\frac{1}{2}\operatorname{dist}_{\sigma}(a,b)$; (iii) $\frac{2}{\pi}\operatorname{dist}_{\sigma}(a,b)\le\rho(a,b)\le\operatorname{dist}_{\sigma}(a,b)$, 其中 $\rho$ 为球弦度量.
+证明: (i) $\operatorname{dist}_{\sigma}(a,b)=2\arctan\lvert\frac{a-b}{1+\bar{a}b}\rvert$; (ii) $\rho(a,b)=2\sin\frac{1}{2}\operatorname{dist}_{\sigma}(a,b)$; (iii) $\frac{2}{\pi}\operatorname{dist}_{\sigma}(a,b)\le\rho(a,b)\le\operatorname{dist}_{\sigma}(a,b)$, 其中 $\rho$ 为球弦度量.
 
 ## 2.5-2
 

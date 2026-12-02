@@ -18,7 +18,7 @@
 
 ## 5.5-9
 
-证明等式 $\overline{e^{iz}}=e^{-i\overline{z}}$ 成立.
+证明等式 $\bar{e^{iz}}=e^{-i\bar{z}}$ 成立.
 
 ## 6.5-2
 

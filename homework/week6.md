@@ -6,7 +6,7 @@
 
 ## 10.4-4
 
-令 $f$ 为有界区域 $D\subset\mathbb{C}$ 上的全纯函数且 $f$ 在闭区域 $\overline{D}$ 上是连续的. 若 $\lvert{}f(z)\rvert=\alpha$, $\forall{}z\in\partial{}D$. 证明: 要么 $f$ 为常值的要么它在 $D$ 内有零点.
+令 $f$ 为有界区域 $D\subset\mathbb{C}$ 上的全纯函数且 $f$ 在闭区域 $\bar{D}$ 上是连续的. 若 $\lvert{}f(z)\rvert=\alpha$, $\forall{}z\in\partial{}D$. 证明: 要么 $f$ 为常值的要么它在 $D$ 内有零点.
 
 ## 10.4-6
 

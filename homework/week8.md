@@ -6,7 +6,7 @@
 
 ## 13.4-8
 
-令 $D\subset\mathbb{C}$ 是由 Jordan 闭曲线 $\gamma_{1}$ 和 $\gamma_{2}$ 围成的区域, 其中 $\gamma_{1}$ 包含于 $\gamma_{2}$ 的内区域, $f$ 是闭区域 $\overline{D}$ 上的全纯函数. 证明:
+令 $D\subset\mathbb{C}$ 是由 Jordan 闭曲线 $\gamma_{1}$ 和 $\gamma_{2}$ 围成的区域, 其中 $\gamma_{1}$ 包含于 $\gamma_{2}$ 的内区域, $f$ 是闭区域 $\bar{D}$ 上的全纯函数. 证明:
 
 $$
 f(z)=f_{1}(z)+f_{2}(z),\quad\forall{}z\in{}D,
